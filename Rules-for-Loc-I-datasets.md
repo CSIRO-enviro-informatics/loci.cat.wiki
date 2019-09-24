@@ -3,12 +3,22 @@
 This page describes rules for datasets to be Loc-I conformant. Conforming to these rules will enable datasets to be integrated in the Loc-I index.
 
 # URI Naming conventions
+## Conformance to AGLDWG guidelines
 
-Loc-I names are mostly in the linked.data.gov.au domain, therefore should follow the [AGLDWG URI Guideline](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md). 
-The specific guideline for /dataset/ PIDs allows for an optional 'class-path' element in the URI to indicate the item-type. 
+Loc-I names in the linked.data.gov.au domain should follow the [AGLDWG URI Guideline](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#61-dataset-pid-uri-pattern). 
+The pattern for a dataset is:
+```
+http://linked.data.gov.au/dataset/{datasetID}
+```
+and for individual items in a dataset:
+```
+http://linked.data.gov.au/dataset/{datasetID}[/{class-path}](/#){resourceID}
+```
+Note that the 'class-path' element is optional, but if present is generally used for the resource _type_.  
 
-Including the type in the URI was the pattern originally proposed by the UK Government LDWG.
-AGLDWG followed along. It is usually harmless, however, in practice many resources have multiple types (at the very least they are also members of the superclass). And it is not impossible to imagine that the resource denoted by a URI could be re-classified. By embedding the type in the URI your flexibility in managing some workflows is compromised.
+Some resources have multiple types (at the very least they are also members of the superclass). And it is not impossible that the resource denoted by a URI could be re-classified. By embedding the type in the URI some workflows may be disabled, though it might be argued that re-classification necessarily implies a change of identity. 
+
+## URIs for ASGS data
 
 Ideal pattern: 
 
@@ -28,6 +38,14 @@ But in practice the last line is
 | --- | --- | --- |
 | http://linked.data.gov.au/def/asgs#Country | http://linked.data.gov.au/dataset/asgs2016/australia | http://linked.data.gov.au/dataset/asgs2016/australia/036 |
 TBC
+
+## URIs for G-NAF data
+
+## URIs for Geofabric data
+
+## URIs in linksets
+
+
 
 # Topology rules and standardisation
 
