@@ -26,8 +26,8 @@ Note that the `/{class}` path element is optional.
 
 Note that either `/` or `#` separates the base URI from the `{individualID}`.  
 
-Including the `{class}` in the URI means that the classification must be known when the identifier is assigned. 
-Since (a) some resources have multiple types, and (b) a resource denoted by a URI may be re-classified after assignment of its identifier, the appearance of `{class}` in the identifier means that some workflows are disabled. 
+_If you include the `{class}` in the URI then that requires that the classification of the item is known when the identifier is assigned. 
+Due to the fact that (a) some resources have multiple types, and (b) a resource denoted by a URI may be re-classified after assignment of its identifier, the appearance of `{class}` in the identifier means that some identifiers might be ambiguous, or some lifecycle transitions effectively disabled._ 
 
 ## ASGS 
 ### Definitions
