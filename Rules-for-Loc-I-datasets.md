@@ -39,14 +39,15 @@ The value for `{defID}` is the class- or property-name.
 
 ### Data
 ASGS is redefined following each Australian census, so the ASGS dataset is intrinsically timestamped. 
+Therefore the relevant census **year**  is included in the dataset identifier. 
 
 The token for `{datasetID}` for the 2016 ASGS is `asgs2016`. 
-The token for `{class}` is the class-name from the [ASGS Ontology](http://www.linked.data.gov.au/def/asgs/), converted to all lower-case. 
+The token for `{class}` is the class-name from the [ASGS Ontology](http://www.linked.data.gov.au/def/asgs/), converted to **all lower-case**. 
 The separator to the `{individualID}` is `/`. 
 The token for `{individualID}` is the original identifier from the ASGS for each individual (feature).   
 
 In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
-The register is denoted `http://linked.data.gov.au/dataset/asgs2016/{class-name}`. 
+The ASGS registers are denoted `http://linked.data.gov.au/dataset/asgs2016/{class-name}`. 
 
 ### ASGS Summary and examples
 
@@ -79,22 +80,48 @@ The value for `{defID}` is the class- or property-name.
 G-NAF is continuously updated, but identifiers within Open-G-NAF are maintained across updates, or retired and not re-used.  
 
 The token for `{datasetID}` is `gnaf`. 
-The token for `{class}` is the class-name from the [G-NAF Ontology](http://www.linked.data.gov.au/def/gnaf/), converted to lowerCamelCase. 
+The token for `{class}` is the class-name from the [G-NAF Ontology](http://www.linked.data.gov.au/def/gnaf/), converted to **lowerCamelCase**. 
 The separator to the `{individualID}` is `/`. 
 The token for `{individualID}` is the original identifier from Open-G-NAF for each individual (feature).   
 
 In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
-The register is denoted `http://linked.data.gov.au/dataset/gnaf/{class-name}`. 
+The G-NAF registers are denoted `http://linked.data.gov.au/dataset/gnaf/{class-name}`. 
 
 ### G-NAF Summary and examples
 
 | Class | Register | Example individual |
 | --- | --- | --- |
 |  http://linked.data.gov.au/def/gnaf#Address| http://linked.data.gov.au/dataset/gnaf/address |  http://linked.data.gov.au/dataset/gnaf/address/GAACT714845933 |
-| http://linked.data.gov.au/def/gnaf# | http://linked.data.gov.au/dataset/gnaf/streetLocality | http://linked.data.gov.au/dataset/gnaf/streetLocality/NSW2856338 |
-| http://linked.data.gov.au/def/asgs#Country | http://linked.data.gov.au/dataset/gnaf/locality | http://linked.data.gov.au/dataset/gnaf/locality/198023 |
+| http://linked.data.gov.au/def/gnaf#StreetLocality  | http://linked.data.gov.au/dataset/gnaf/streetLocality | http://linked.data.gov.au/dataset/gnaf/streetLocality/NSW2856338 |
+| http://linked.data.gov.au/def/asgs#Locality| http://linked.data.gov.au/dataset/gnaf/locality | http://linked.data.gov.au/dataset/gnaf/locality/198023 |
 
-## URIs for Geofabric data
+## Hydrologic Geofabric
+### Definitions
+Classes and properties for Geofabric are defined in the [eofabric Ontology](http://www.linked.data.gov.au/def/geofabric). 
+The base uri for this ontology is `http://www.linked.data.gov.au/def/geofabric#`. 
+
+The token for `{scope}` is `geofabric`. 
+The separator to the `{defID}` is `#`. 
+The value for `{defID}` is the class- or property-name. 
+
+### Data
+GeoFabric is updated at irregular intervals, but identifiers within Geofabric are maintained across updates, or retired and not re-used.  
+
+The token for `{datasetID}` is `geofabric`. 
+The token for `{class}` is the class-name from the [Geofabric Ontology](http://www.linked.data.gov.au/def/geofabric/), converted to **all lower case**. 
+The separator to the `{individualID}` is `/`. 
+The token for `{individualID}` is the original identifier from the Geofabric data for each individual (feature).   
+
+In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
+The Geofabric registers are denoted `http://linked.data.gov.au/dataset/geofabric/{class-name}`. 
+
+### Geofabric Summary and examples
+
+| Class | Register | Example individual |
+| --- | --- | --- |
+|  http://linked.data.gov.au/def/geofabric#ContractedCatchment | http://linked.data.gov.au/dataset/geofabric/contractedcatchment |  http://linked.data.gov.au/dataset/geofabric/contractedcatchment/9550009 |
+| http://linked.data.gov.au/def/geofabric#DrainageDivision | http://linked.data.gov.au/dataset/geofabric/drainagedivision | http://linked.data.gov.au/dataset/geofabric/drainagedivision/9400214 |
+| http://linked.data.gov.au/def/geofabric#RiverRegion | http://linked.data.gov.au/dataset/geofabric/riverregion  | http://linked.data.gov.au/dataset/geofabric/riverregion/9400228> |
 
 ## URIs in linksets
 
