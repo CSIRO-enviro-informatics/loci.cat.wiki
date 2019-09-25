@@ -59,7 +59,7 @@ The ASGS registers are denoted `http://linked.data.gov.au/dataset/asgs2016/{clas
 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel3/80106 | http://linked.data.gov.au/def/asgs#StatisticalAreaLevel3 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel3 |
 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel4/207 | http://linked.data.gov.au/def/asgs#StatisticalAreaLevel4 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel4 |
 | http://linked.data.gov.au/dataset/asgs2016/stateorterritory/2 | http://linked.data.gov.au/def/asgs#StateOrTerritory | http://linked.data.gov.au/dataset/asgs2016/stateorterritory |
-| _Note that for the SAL6 'Australia' the individual and register URI uses /australia/ rather than the class name /country/_ |||
+| _Note that for the SAL6 'Australia' the individual and register URI uses /australia/ rather than the class name /country/_ ||
 | http://linked.data.gov.au/dataset/asgs2016/australia/036 | http://linked.data.gov.au/def/asgs#Country | http://linked.data.gov.au/dataset/asgs2016/australia | 
 
 ## G-NAF
@@ -84,11 +84,11 @@ The G-NAF registers are denoted `http://linked.data.gov.au/dataset/gnaf/{class-n
 
 ### G-NAF Summary and examples
 
-| Class | Register | Example individual |
+| Example individual | Class | Register |
 | --- | --- | --- |
-|  http://linked.data.gov.au/def/gnaf#Address| http://linked.data.gov.au/dataset/gnaf/address |  http://linked.data.gov.au/dataset/gnaf/address/GAACT714845933 |
-| http://linked.data.gov.au/def/gnaf#StreetLocality  | http://linked.data.gov.au/dataset/gnaf/streetLocality | http://linked.data.gov.au/dataset/gnaf/streetLocality/NSW2856338 |
-| http://linked.data.gov.au/def/asgs#Locality| http://linked.data.gov.au/dataset/gnaf/locality | http://linked.data.gov.au/dataset/gnaf/locality/198023 |
+| http://linked.data.gov.au/dataset/gnaf/address/GAACT714845933 | http://linked.data.gov.au/def/gnaf#Address| http://linked.data.gov.au/dataset/gnaf/address |
+| http://linked.data.gov.au/dataset/gnaf/streetLocality/NSW2856338 | http://linked.data.gov.au/def/gnaf#StreetLocality | http://linked.data.gov.au/dataset/gnaf/streetLocality |
+| http://linked.data.gov.au/dataset/gnaf/locality/198023 | http://linked.data.gov.au/def/asgs#Locality| http://linked.data.gov.au/dataset/gnaf/locality |
 
 ## Hydrologic Geofabric
 ### Definitions
@@ -112,11 +112,11 @@ The Geofabric registers are denoted `http://linked.data.gov.au/dataset/geofabric
 
 ### Geofabric Summary and examples
 
-| Class | Register | Example individual |
+| Example individual | Class | Register |
 | --- | --- | --- |
-|  http://linked.data.gov.au/def/geofabric#ContractedCatchment | http://linked.data.gov.au/dataset/geofabric/contractedcatchment |  http://linked.data.gov.au/dataset/geofabric/contractedcatchment/9550009 |
-| http://linked.data.gov.au/def/geofabric#DrainageDivision | http://linked.data.gov.au/dataset/geofabric/drainagedivision | http://linked.data.gov.au/dataset/geofabric/drainagedivision/9400214 |
-| http://linked.data.gov.au/def/geofabric#RiverRegion | http://linked.data.gov.au/dataset/geofabric/riverregion  | http://linked.data.gov.au/dataset/geofabric/riverregion/9400228> |
+|  http://linked.data.gov.au/dataset/geofabric/contractedcatchment/9550009 | http://linked.data.gov.au/def/geofabric#ContractedCatchment | http://linked.data.gov.au/dataset/geofabric/contractedcatchment |
+| http://linked.data.gov.au/dataset/geofabric/drainagedivision/9400214 | http://linked.data.gov.au/def/geofabric#DrainageDivision | http://linked.data.gov.au/dataset/geofabric/drainagedivision |
+| http://linked.data.gov.au/dataset/geofabric/riverregion/9400228 | http://linked.data.gov.au/def/geofabric#RiverRegion | http://linked.data.gov.au/dataset/geofabric/riverregion |
 
 ## URIs in linksets
 
