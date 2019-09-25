@@ -18,11 +18,12 @@ The [pattern for the URI for a dataset](https://github.com/AGLDWG/guidelines/blo
 ```
 http://linked.data.gov.au/dataset/{datasetID}
 ```
-and for individual items in a dataset:
+and for [individual items in a dataset](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#61-dataset-pid-uri-pattern) is:
 ```
-http://linked.data.gov.au/dataset/{datasetID}[/{class}](/#){resourceID}
+http://linked.data.gov.au/dataset/{datasetID}[/{class}](/#){individualID}
 ```
-Note that the `{class}` element is optional, and either `/` or `#` separates the `{resourceID}`.  
+Note that the `/{class}` path element is optional. 
+Note that either `/` or `#` separates the base URI from the `{individualID}`.  
 
 Including the `{class}` in the URI means that the classification must be known when the identifier is assigned. 
 Since (a) some resources have multiple types, and (b) a resource denoted by a URI may be re-classified after assignment of its identifier, the appearance of `{class}` in the identifier means that some workflows are disabled. 
@@ -41,8 +42,8 @@ ASGS is redefined following each Australian census, so the ASGS dataset is intri
 
 The token for `{datasetID}` for the 2016 ASGS is `asgs2016`. 
 The token for `{class}` is the class-name from the [ASGS Ontology](http://www.linked.data.gov.au/def/asgs/), converted to all lower-case. 
-The separator to the `{resourceID}` is `/`. 
-The token for `{resourceID}` is the original identifier from the ASGS for each individual (feature).   
+The separator to the `{individualID}` is `/`. 
+The token for `{individualID}` is the original identifier from the ASGS for each individual (feature).   
 
 In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
 The register is denoted `http://linked.data.gov.au/dataset/asgs2016/{class-name}`. 
@@ -64,9 +65,34 @@ But in practice the last line is
 | Class | Register | Instance |
 | --- | --- | --- |
 | http://linked.data.gov.au/def/asgs#Country | http://linked.data.gov.au/dataset/asgs2016/australia | http://linked.data.gov.au/dataset/asgs2016/australia/036 |
-TBC
 
-## URIs for G-NAF data
+## G-NAF
+### Definitions
+Classes and properties for G-NAF are defined in the [G-NAF Ontology](http://www.linked.data.gov.au/def/gnaf). 
+The base uri for this ontology is `http://www.linked.data.gov.au/def/gnaf#`. 
+
+The token for `{scope}` is `gnaf`. 
+The separator to the `{defID}` is `#`. 
+The value for `{defID}` is the class- or property-name. 
+
+### Data
+G-NAF is continuously updated, but identifiers within Open-G-NAF are maintained across updates, or retired and not re-used.  
+
+The token for `{datasetID}` is `gnaf`. 
+The token for `{class}` is the class-name from the [G-NAF Ontology](http://www.linked.data.gov.au/def/gnaf/), converted to lowerCamelCase. 
+The separator to the `{individualID}` is `/`. 
+The token for `{individualID}` is the original identifier from Open-G-NAF for each individual (feature).   
+
+In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
+The register is denoted `http://linked.data.gov.au/dataset/gnaf/{class-name}`. 
+
+### G-NAF Summary and examples
+
+| Class | Register | Example individual |
+| --- | --- | --- |
+|  http://linked.data.gov.au/def/gnaf#Address| http://linked.data.gov.au/dataset/gnaf/address |  http://linked.data.gov.au/dataset/gnaf/address/GAACT714845933 |
+| http://linked.data.gov.au/def/gnaf# | http://linked.data.gov.au/dataset/gnaf/streetLocality | http://linked.data.gov.au/dataset/gnaf/streetLocality/NSW2856338 |
+| http://linked.data.gov.au/def/asgs#Country | http://linked.data.gov.au/dataset/gnaf/locality | http://linked.data.gov.au/dataset/gnaf/locality/198023 |
 
 ## URIs for Geofabric data
 
