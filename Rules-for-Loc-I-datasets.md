@@ -59,7 +59,7 @@ The ASGS registers are denoted `http://linked.data.gov.au/dataset/asgs2016/{clas
 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel3/80106 | http://linked.data.gov.au/def/asgs#StatisticalAreaLevel3 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel3 |
 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel4/207 | http://linked.data.gov.au/def/asgs#StatisticalAreaLevel4 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel4 |
 | http://linked.data.gov.au/dataset/asgs2016/stateorterritory/2 | http://linked.data.gov.au/def/asgs#StateOrTerritory | http://linked.data.gov.au/dataset/asgs2016/stateorterritory |
-| _Note that for the SAL6 'Australia' the individual and register URI uses /australia/ rather than the class name /country/_ ||
+| For the SAL6 'Australia' the _individual_ and _register_ URI uses /australia/ rather than the _class name_ i.e. /country/ |||
 | http://linked.data.gov.au/dataset/asgs2016/australia/036 | http://linked.data.gov.au/def/asgs#Country | http://linked.data.gov.au/dataset/asgs2016/australia | 
 
 ## G-NAF
