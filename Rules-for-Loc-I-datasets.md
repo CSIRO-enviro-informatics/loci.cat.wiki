@@ -23,6 +23,7 @@ and for [individual items in a dataset](https://github.com/AGLDWG/guidelines/blo
 http://linked.data.gov.au/dataset/{datasetID}[/{class}](/#){individualID}
 ```
 Note that the `/{class}` path element is optional. 
+
 Note that either `/` or `#` separates the base URI from the `{individualID}`.  
 
 Including the `{class}` in the URI means that the classification must be known when the identifier is assigned. 
@@ -34,7 +35,9 @@ Classes and properties for ASGS are defined in the [ASGS Ontology](http://www.li
 The base uri for this ontology is `http://www.linked.data.gov.au/def/asgs#`. 
 
 The token for `{scope}` is `asgs`. 
+
 The separator to the `{defID}` is `#`. 
+
 The value for `{defID}` is the class- or property-name. 
 
 ### Data
@@ -42,8 +45,11 @@ ASGS is redefined following each Australian census, so the ASGS dataset is intri
 Therefore the relevant census **year**  is included in the dataset identifier. 
 
 The token for `{datasetID}` for the 2016 ASGS is `asgs2016`. 
+
 The token for `{class}` is the class-name from the [ASGS Ontology](http://www.linked.data.gov.au/def/asgs/), converted to **all lower-case**. 
+
 The separator to the `{individualID}` is `/`. 
+
 The token for `{individualID}` is the original identifier from the ASGS for each individual (feature).   
 
 In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
@@ -68,15 +74,20 @@ Classes and properties for G-NAF are defined in the [G-NAF Ontology](http://www.
 The base uri for this ontology is `http://www.linked.data.gov.au/def/gnaf#`. 
 
 The token for `{scope}` is `gnaf`. 
+
 The separator to the `{defID}` is `#`. 
+
 The value for `{defID}` is the class- or property-name. 
 
 ### Data
 G-NAF is continuously updated, but identifiers within Open-G-NAF are maintained across updates, or retired and not re-used.  
 
 The token for `{datasetID}` is `gnaf`. 
+
 The token for `{class}` is the class-name from the [G-NAF Ontology](http://www.linked.data.gov.au/def/gnaf/), converted to **lowerCamelCase**. 
+
 The separator to the `{individualID}` is `/`. 
+
 The token for `{individualID}` is the original identifier from Open-G-NAF for each individual (feature).   
 
 In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
@@ -96,15 +107,20 @@ Classes and properties for Hydrologic Geofabric are defined in the [Geofabric On
 The base uri for this ontology is `http://www.linked.data.gov.au/def/geofabric#`. 
 
 The token for `{scope}` is `geofabric`. 
+
 The separator to the `{defID}` is `#`. 
+
 The value for `{defID}` is the class- or property-name. 
 
 ### Data
 GeoFabric is updated at irregular intervals, but identifiers within Geofabric are maintained across updates, or retired and not re-used.  
 
 The token for `{datasetID}` is `geofabric`. 
+
 The token for `{class}` is the class-name from the [Geofabric Ontology](http://www.linked.data.gov.au/def/geofabric/), converted to **all lower case**. 
+
 The separator to the `{individualID}` is `/`. 
+
 The token for `{individualID}` is the original identifier from the Geofabric data for each individual (feature).   
 
 In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
