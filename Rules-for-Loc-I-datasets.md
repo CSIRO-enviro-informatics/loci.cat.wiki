@@ -51,21 +51,16 @@ The ASGS registers are denoted `http://linked.data.gov.au/dataset/asgs2016/{clas
 
 ### ASGS Summary and examples
 
-| Class | Register | Example individual |
+| Example individual | Class | Register |
 | --- | --- | --- |
-|  http://linked.data.gov.au/def/asgs#MeshBlock | http://linked.data.gov.au/dataset/asgs2016/meshblock |  http://linked.data.gov.au/dataset/asgs2016/meshblock/50259230000 |
-| http://linked.data.gov.au/def/asgs#StatisticalAreaLevel1 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/50102100504 | 
-| http://linked.data.gov.au/def/asgs#StatisticalAreaLevel2 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel2 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel2/308031218 |
-| http://linked.data.gov.au/def/asgs#StatisticalAreaLevel3 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel3 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel3/80106 |
-| http://linked.data.gov.au/def/asgs#StatisticalAreaLevel4 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel4 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel4/207 |
-| http://linked.data.gov.au/def/asgs#StateOrTerritory | http://linked.data.gov.au/dataset/asgs2016/stateorterritory | http://linked.data.gov.au/dataset/asgs2016/stateorterritory/2 |
-| http://linked.data.gov.au/def/asgs#Country | http://linked.data.gov.au/dataset/asgs2016/country | http://linked.data.gov.au/dataset/asgs2016/country/61 |
-
-But in practice the last line is 
-
-| Class | Register | Instance |
-| --- | --- | --- |
-| http://linked.data.gov.au/def/asgs#Country | http://linked.data.gov.au/dataset/asgs2016/australia | http://linked.data.gov.au/dataset/asgs2016/australia/036 |
+| http://linked.data.gov.au/dataset/asgs2016/meshblock/50259230000 |  http://linked.data.gov.au/def/asgs#MeshBlock | http://linked.data.gov.au/dataset/asgs2016/meshblock  |
+| http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/50102100504 | http://linked.data.gov.au/def/asgs#StatisticalAreaLevel1 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1 | 
+| http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel2/308031218 | http://linked.data.gov.au/def/asgs#StatisticalAreaLevel2 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel2 |
+| http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel3/80106 | http://linked.data.gov.au/def/asgs#StatisticalAreaLevel3 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel3 |
+| http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel4/207 | http://linked.data.gov.au/def/asgs#StatisticalAreaLevel4 | http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel4 |
+| http://linked.data.gov.au/dataset/asgs2016/stateorterritory/2 | http://linked.data.gov.au/def/asgs#StateOrTerritory | http://linked.data.gov.au/dataset/asgs2016/stateorterritory |
+| _Note that for the SAL6 'Australia' the individual and register URI uses /australia/ rather than the class name /country/_ |||
+| http://linked.data.gov.au/dataset/asgs2016/australia/036 | http://linked.data.gov.au/def/asgs#Country | http://linked.data.gov.au/dataset/asgs2016/australia | 
 
 ## G-NAF
 ### Definitions
