@@ -30,7 +30,7 @@ _If the `{class}` is included within the URI then the classification of the item
 Some individuals are members of more than one class, so the appearance of a single `{class}` in the identifier means that the identifier might be ambiguous. 
 An individual may be re-classified after assignment of its identifier, so this may impact URI assignment for some lifecycle transitions._ 
 
-## ASGS 
+## ASGS data
 ### Definitions
 Classes and properties for ASGS are defined in the [ASGS Ontology](http://www.linked.data.gov.au/def/asgs). 
 The base uri for this ontology is `http://www.linked.data.gov.au/def/asgs#`. 
@@ -71,7 +71,7 @@ The ASGS registers are denoted `http://linked.data.gov.au/dataset/asgs2016/{clas
 Note: in the last line, for the SAL6 'Australia' the _individual_ and _register_ URIs use /australia/ rather than the _class name_ i.e. /country/ . This follows a pattern inherited from the ASGS reference. 
 
 
-## G-NAF
+## G-NAF data
 ### Definitions
 Classes and properties for G-NAF are defined in the [G-NAF Ontology](http://www.linked.data.gov.au/def/gnaf). 
 The base uri for this ontology is `http://www.linked.data.gov.au/def/gnaf#`. 
@@ -104,7 +104,7 @@ The G-NAF registers are denoted `http://linked.data.gov.au/dataset/gnaf/{class-n
  http://linked.data.gov.au/dataset/gnaf/streetLocality/NSW2856338 | http://linked.data.gov.au/def/gnaf#StreetLocality | http://linked.data.gov.au/dataset/gnaf/streetLocality 
  http://linked.data.gov.au/dataset/gnaf/locality/198023 | http://linked.data.gov.au/def/asgs#Locality| http://linked.data.gov.au/dataset/gnaf/locality 
 
-## Hydrologic Geofabric
+## Hydrologic Geofabric data
 ### Definitions
 Classes and properties for Hydrologic Geofabric are defined in the [Geofabric Ontology](http://www.linked.data.gov.au/def/geofabric). 
 The base uri for this ontology is `http://www.linked.data.gov.au/def/geofabric#`. 
@@ -137,7 +137,30 @@ The Geofabric registers are denoted `http://linked.data.gov.au/dataset/geofabric
  http://linked.data.gov.au/dataset/geofabric/drainagedivision/9400214 | http://linked.data.gov.au/def/geofabric#DrainageDivision | http://linked.data.gov.au/dataset/geofabric/drainagedivision 
  http://linked.data.gov.au/dataset/geofabric/riverregion/9400228 | http://linked.data.gov.au/def/geofabric#RiverRegion | http://linked.data.gov.au/dataset/geofabric/riverregion 
 
-## URIs in linksets
+## Linksets
+### Definitions
+Classes and properties for Loc-I linksets are defined in the [Loc-I Ontology](http://www.linked.data.gov.au/def/loci). 
+The base uri for this ontology is `http://www.linked.data.gov.au/def/loci#`. 
+
+The token for `{scope}` is `loci`. 
+
+The separator to the `{defID}` is `#`. 
+
+The value for `{defID}` is the class- or property-name. 
+
+`rdf:Statement` ... 
+
+### Data 
+Loc-I linksets are computed ... 
+
+is updated at irregular intervals, but identifiers within Loc-I linksets ... are maintained across updates, or retired and not re-used.  
+
+The token for `{datasetID}` is `loci`. 
+
+
+
+
+### Linkset summary and example
 
 
 
