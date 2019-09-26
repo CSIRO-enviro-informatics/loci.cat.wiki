@@ -5,16 +5,16 @@ This page describes rules for datasets to be Loc-I conformant. Conforming to the
 # URI Naming conventions
 ## Conformance to AGLDWG guidelines
 
-Loc-I names in the linked.data.gov.au domain should follow the [AGLDWG URI Guideline](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md). 
+Loc-I names in the linked.data.gov.au domain must follow the [AGLDWG URI Guideline](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md). 
 
 ### Definitions
-The [pattern for the URI for a definition](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#Definitional) (class, concept, controlled-vocabulary or vocabulary item) is: 
+The [URI pattern for a definition](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#Definitional) (class, concept, controlled-vocabulary or vocabulary item) is: 
 ```
 http://linked.data.gov.au/def/{scope}(/#){defID}
 ```
 
 ### Datasets
-The [pattern for the URI for a dataset](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#61-dataset-pid-uri-pattern) is:
+The [URI pattern for a dataset as a whole](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#61-dataset-pid-uri-pattern) is:
 ```
 http://linked.data.gov.au/dataset/{datasetID}
 ```
@@ -26,8 +26,9 @@ Note that the `/{class}` path element is optional.
 
 Note that either `/` or `#` separates the base URI from the `{individualID}`.  
 
-_If you include the `{class}` in the URI then that requires that the classification of the item is known when the identifier is assigned. 
-Due to the fact that (a) some resources have multiple types, and (b) a resource denoted by a URI may be re-classified after assignment of its identifier, the appearance of `{class}` in the identifier means that some identifiers might be ambiguous, or some lifecycle transitions effectively disabled._ 
+_If the `{class}` is included within the URI then the classification of the item must be known when the identifier is assigned. 
+Some individuals are members of more than one class, so the appearance of a single `{class}` in the identifier means that the identifier might be ambiguous. 
+An individual may be re-classified after assignment of its identifier, so this may impact URI assignment for some lifecycle transitions._ 
 
 ## ASGS 
 ### Definitions
