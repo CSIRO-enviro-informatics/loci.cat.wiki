@@ -55,6 +55,7 @@ The token for `{individualID}` is the original identifier from the ASGS for each
 
 In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
 The ASGS registers are denoted `http://linked.data.gov.au/dataset/asgs2016/{class-name}`. 
+The membership predicate is `reg:register`. 
 
 ### ASGS Summary and examples
 
@@ -95,6 +96,7 @@ The token for `{individualID}` is the original identifier from Open-G-NAF for ea
 
 In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
 The G-NAF registers are denoted `http://linked.data.gov.au/dataset/gnaf/{class-name}`. 
+The membership predicate is `reg:register`. 
 
 ### G-NAF Summary and examples
 
@@ -128,6 +130,7 @@ The token for `{individualID}` is the original identifier from the Geofabric dat
 
 In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
 The Geofabric registers are denoted `http://linked.data.gov.au/dataset/geofabric/{class-name}`. 
+The membership predicate is `reg:register`. 
 
 ### Geofabric Summary and examples
 
@@ -148,17 +151,11 @@ The separator to the `{defID}` is `#`.
 
 The value for `{defID}` is the class- or property-name. 
 
-`rdf:Statement` ... 
-
 ### Data 
-Loc-I linksets are computed ... 
-
-is updated at irregular intervals, but identifiers within Loc-I linksets ... are maintained across updates, or retired and not re-used.  
-
-The token for `{datasetID}` is `loci`. 
-
-
-
+A `loci:Linkset` is composed of a set of `loci:DatasetLinkingStatement` individuals. 
+Each `loci:DatasetLinkingStatement` describes a relationship between a two features from different datasets. 
+All of the statements relating a particular pair of datasets are members of single linkset. 
+The membership predicate is `dct:isPartOf`. 
 
 ### Linkset summary and example
 
