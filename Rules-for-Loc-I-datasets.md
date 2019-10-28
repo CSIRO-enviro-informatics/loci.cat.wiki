@@ -157,15 +157,19 @@ Each `loci:DatasetLinkingStatement` describes a relationship between a two featu
 All of the statements relating a particular pair of datasets are members of single linkset. 
 The membership predicate is `dct:isPartOf`. 
 
+TBC
+
 ### Linkset summary and example
 
+TBC
 
 # Fields to include for Loc-I Feature instances
 
-* geosparql:geometry (even if it is just a point)
+* geosparql:hasGeometry (even if it is just a point)
+    * geosparql:defaultGeometry (probably a point or a bbox)
 * rdfs:label
 * rdfs:comment (optional)
-* LocI Feature type
+* LocI Feature type (use rdf:type to indicate class from the relevant ontology, or dct:type otherwise)
 
 
 # Topology rules and standardisation
