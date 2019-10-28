@@ -160,6 +160,13 @@ The membership predicate is `dct:isPartOf`.
 ### Linkset summary and example
 
 
+# Fields to include for Loc-I Feature instances
+
+* geosparql:geometry (even if it is just a point)
+* rdfs:label
+* rdfs:comment (optional)
+* LocI Feature type
+
 
 # Topology rules and standardisation
 
