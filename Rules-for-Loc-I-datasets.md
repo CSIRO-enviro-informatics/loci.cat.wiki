@@ -158,7 +158,7 @@ What's required for Linksets.
 ### Definitions
 
 Classes and properties for Loc-I linksets are defined in the [Loc-I Ontology](http://www.linked.data.gov.au/def/loci). 
-The base uri for this ontology is `[http://www.linked.data.gov.au/def/loci#](http://www.linked.data.gov.au/def/loci#)`. The token for `{scope}` is `loci`. 
+The base uri for this ontology is `http://www.linked.data.gov.au/def/loci#`. The token for `{scope}` is `loci`. 
 
 The separator to the `{defID}` is `#`. 
 
