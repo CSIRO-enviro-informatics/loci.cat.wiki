@@ -3,17 +3,20 @@
 This page describes rules for datasets to be Loc-I conformant. Conforming to these rules will enable datasets to be integrated in the Loc-I index.
 
 # URI Naming conventions
+
 ## Conformance to AGLDWG guidelines
 
-Loc-I names in the linked.data.gov.au domain must follow the [AGLDWG URI Guideline](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md). 
+Loc-I names in the linked.data.gov.au domain must follow the [AGLDWG URI Guideline](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md).
 
 ### Definitions
-The [URI pattern for a definition](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#Definitional) (class, concept, controlled-vocabulary or vocabulary item) is: 
+
+The [URI pattern for a definition](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#Definitional) (class, concept, controlled-vocabulary or vocabulary item) is:
 ```
 http://linked.data.gov.au/def/{scope}(/#){defID}
 ```
 
 ### Datasets
+
 The [URI pattern for a dataset as a whole](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#61-dataset-pid-uri-pattern) is:
 ```
 http://linked.data.gov.au/dataset/{datasetID}
@@ -22,16 +25,18 @@ and for [individual items in a dataset](https://github.com/AGLDWG/guidelines/blo
 ```
 http://linked.data.gov.au/dataset/{datasetID}[/{class}](/#){individualID}
 ```
-Note that the `/{class}` path element is optional. 
+Note that the `/{class}` path element is optional.
 
-Note that either `/` or `#` separates the base URI from the `{individualID}`.  
+Note that either `/` or `#` separates the base URI from the `{individualID}`.
 
-_If the `{class}` is included within the URI then the classification of the item must be known when the identifier is assigned. 
-Some individuals are members of more than one class, so the appearance of a single `{class}` in the identifier means that the identifier might be ambiguous. 
-An individual may be re-classified after assignment of its identifier, so this may impact URI assignment for some lifecycle transitions._ 
+_If the `{class}` is included within the URI then the classification of the item must be known when the identifier is assigned.
+Some individuals are members of more than one class, so the appearance of a single `{class}` in the identifier means that the identifier might be ambiguous.
+An individual may be re-classified after assignment of its identifier, so this may impact URI assignment for some lifecycle transitions._
 
 ## ASGS data
+
 ### Definitions
+
 Classes and properties for ASGS are defined in the [ASGS Ontology](http://www.linked.data.gov.au/def/asgs). 
 The base uri for this ontology is `http://www.linked.data.gov.au/def/asgs#`. 
 
@@ -42,6 +47,7 @@ The separator to the `{defID}` is `#`.
 The value for `{defID}` is the class- or property-name. 
 
 ### Data
+
 ASGS is redefined following each Australian census, so the ASGS dataset is intrinsically timestamped. 
 Therefore the relevant census **year**  is included in the dataset identifier. 
 
@@ -71,9 +77,10 @@ The membership predicate is `reg:register`.
 
 Note: in the last line, for the SAL6 'Australia' the _individual_ and _register_ URIs use /australia/ rather than the _class name_ i.e. /country/ . This follows a pattern inherited from the ASGS reference. 
 
-
 ## G-NAF data
+
 ### Definitions
+
 Classes and properties for G-NAF are defined in the [G-NAF Ontology](http://www.linked.data.gov.au/def/gnaf). 
 The base uri for this ontology is `http://www.linked.data.gov.au/def/gnaf#`. 
 
@@ -84,6 +91,7 @@ The separator to the `{defID}` is `#`.
 The value for `{defID}` is the class- or property-name. 
 
 ### Data
+
 G-NAF is continuously updated, but identifiers within Open-G-NAF are maintained across updates, or retired and not re-used.  
 
 The token for `{datasetID}` is `gnaf`. 
@@ -107,7 +115,9 @@ The membership predicate is `reg:register`.
  http://linked.data.gov.au/dataset/gnaf/locality/198023 | http://linked.data.gov.au/def/asgs#Locality| http://linked.data.gov.au/dataset/gnaf/locality 
 
 ## Hydrologic Geofabric data
+
 ### Definitions
+
 Classes and properties for Hydrologic Geofabric are defined in the [Geofabric Ontology](http://www.linked.data.gov.au/def/geofabric). 
 The base uri for this ontology is `http://www.linked.data.gov.au/def/geofabric#`. 
 
@@ -118,6 +128,7 @@ The separator to the `{defID}` is `#`.
 The value for `{defID}` is the class- or property-name. 
 
 ### Data
+
 GeoFabric is updated at irregular intervals, but identifiers within Geofabric are maintained across updates, or retired and not re-used.  
 
 The token for `{datasetID}` is `geofabric`. 
@@ -169,7 +180,7 @@ TBC
 # Fields to include for Loc-I Feature instances
 
 * geosparql:hasGeometry (even if it is just a point)
-    * geosparql:defaultGeometry (probably a point or a bbox)
+  * geosparql:defaultGeometry (probably a point or a bbox)
 * rdfs:label
 * rdfs:comment (optional)
 * LocI Feature type (use rdf:type to indicate class from the relevant ontology, or dct:type otherwise)
@@ -178,4 +189,3 @@ TBC
 # Topology rules and standardisation
 
 TBC
-
