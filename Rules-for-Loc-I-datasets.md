@@ -138,20 +138,23 @@ The membership predicate is `reg:register`.
  --- | --- | --- |
   http://linked.data.gov.au/dataset/geofabric/contractedcatchment/9550009 | http://linked.data.gov.au/def/geofabric#ContractedCatchment | http://linked.data.gov.au/dataset/geofabric/contractedcatchment 
  http://linked.data.gov.au/dataset/geofabric/drainagedivision/9400214 | http://linked.data.gov.au/def/geofabric#DrainageDivision | http://linked.data.gov.au/dataset/geofabric/drainagedivision 
- http://linked.data.gov.au/dataset/geofabric/riverregion/9400228 | http://linked.data.gov.au/def/geofabric#RiverRegion | http://linked.data.gov.au/dataset/geofabric/riverregion 
+ http://linked.data.gov.au/dataset/geofabric/riverregion/9400228 | http://linked.data.gov.au/def/geofabric#RiverRegion | http://linked.data.gov.au/dataset/geofabric/riverregion |
 
 ## Linksets
-### Definitions
-Classes and properties for Loc-I linksets are defined in the [Loc-I Ontology](http://www.linked.data.gov.au/def/loci). 
-The base uri for this ontology is `http://www.linked.data.gov.au/def/loci#`. 
 
-The token for `{scope}` is `loci`. 
+What's required for Linksets.
+
+### Definitions
+
+Classes and properties for Loc-I linksets are defined in the [Loc-I Ontology](http://www.linked.data.gov.au/def/loci). 
+The base uri for this ontology is `[http://www.linked.data.gov.au/def/loci#](http://www.linked.data.gov.au/def/loci#)`. The token for `{scope}` is `loci`. 
 
 The separator to the `{defID}` is `#`. 
 
 The value for `{defID}` is the class- or property-name. 
 
 ### Data 
+
 A `loci:Linkset` is composed of a set of `loci:DatasetLinkingStatement` individuals. 
 Each `loci:DatasetLinkingStatement` describes a relationship between a two features from different datasets. 
 All of the statements relating a particular pair of datasets are members of single linkset. 
@@ -175,7 +178,4 @@ TBC
 # Topology rules and standardisation
 
 TBC
-
-
-
 
