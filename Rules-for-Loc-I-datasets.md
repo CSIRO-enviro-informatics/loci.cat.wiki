@@ -2,6 +2,14 @@
 
 This page describes rules for datasets to be Loc-I conformant. Conforming to these rules will enable datasets to be integrated in the Loc-I index.
 
+Contents
+* [URI Naming conventions](#uri-naming-conventions)
+  * [ASGS Data](#asgs-data)
+  * [G-NAF Data](#g-naf-data)
+  * [Hydrologic Geofabric Data](#hydrologic-geofabric-data)
+* [Fields to include for Loc-I feature instance](#fields-to-include-for-loc-i-feature-instances)
+* [Topology rules and standardisation](#topology-rules-and-standardisation)
+
 # URI Naming conventions
 
 ## Conformance to AGLDWG guidelines
