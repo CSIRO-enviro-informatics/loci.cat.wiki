@@ -50,11 +50,11 @@ Furthermore, since some individuals are members of more than one class, a single
 
 ## Loc-I dataset patterns
 ### Ontologies
-path element | ASGS | G-NAF | GeoFabric 
---- | --- | --- | --- 
-`{scope}` | `asgs` | `gnaf` | `geofabric`
-separator | `#` | `#` | `#` 
-`{defID}` | **Loc-I classes:**<br/> `MeshBlock` `StatisticalAreaLevel1` `StatisticalAreaLevel2` `StatisticalAreaLevel3` `StatisticalAreaLevel4` `StateOrTerritory` `Country` | **Loc-I classes:**<br/> `Address` `StreetLocality` `Locality` | **Loc-I classes:**<br/> `ContractedCatchment` `DrainageDivision` `RiverRegion` 
+path element | [ASGS](http://linked.data.gov.au/def/asgs) | [G-NAF](http://linked.data.gov.au/def/gnaf) | [GeoFabric](http://linked.data.gov.au/def/geofabric) | [Loc-I](http://linked.data.gov.au/def/loci) 
+--- | --- | --- | --- | ---
+`{scope}` | `asgs` | `gnaf` | `geofabric` | `loci`
+separator | `#` | `#` | `#` | `#`
+`{defID}` | **Loc-I classes:**<br/> `MeshBlock` `StatisticalAreaLevel1` `StatisticalAreaLevel2` `StatisticalAreaLevel3` `StatisticalAreaLevel4` `StateOrTerritory` `Country` | **Loc-I classes:**<br/> `Address` `StreetLocality` `Locality` | **Loc-I classes:**<br/> `ContractedCatchment` `DrainageDivision` `RiverRegion` | `DataPublisher` `Dataset` `DatasetLinkingStatement` `Feature` `Linkset`
 
 ### Data
 path element | ASGS | G-NAF | GeoFabric 
