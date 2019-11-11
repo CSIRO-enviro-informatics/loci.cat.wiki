@@ -53,9 +53,7 @@ separator | `/` | `/` | `/`
 item identifier | ASGS ID | OpenGNAF ID | Geofabric ID 
 
 In addition, within the Loc-I cache all individuals from a class are allocated to a collection or bag for that class which is used for paging in pyLDAPI. 
-The ASGS collections are denoted `http://linked.data.gov.au/dataset/asgs2016/{class-name}`. 
-The G-NAF collections are denoted `http://linked.data.gov.au/dataset/gnaf/{class-name}`. 
-The Geofabric collections are denoted `http://linked.data.gov.au/dataset/geofabric/{class-name}`. 
+The collections are denoted `http://linked.data.gov.au/dataset/{datasetID}/{class-name}`. 
 
 ### ASGS Summary and examples
 
