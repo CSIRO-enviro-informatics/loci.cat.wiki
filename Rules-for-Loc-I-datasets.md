@@ -22,20 +22,31 @@ The [URI pattern for a _definition_](https://github.com/AGLDWG/guidelines/blob/m
 ```
 http://linked.data.gov.au/def/{scope}(/#){defID}
 ```
+where `{scope}` identifies the vocabaulary or ontology, and `{defID}` the class, concept, property-type, vocabaulary item, etc.  
 
-### Datasets
-
+### Data
+#### Dataset
 The URI pattern for a [dataset as a whole](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#61-dataset-pid-uri-pattern) is:
 ```
 http://linked.data.gov.au/dataset/{datasetID}
 ```
-Individual [items in a dataset](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#61-dataset-pid-uri-pattern) (such as geographic features or entities) are denoted by a URI which is an extension of the dataset      URI, following the pattern:
+
+#### (Optional) Collection
+The URI pattern for a [collection within a dataset](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#61-dataset-pid-uri-pattern) is:
 ```
-http://linked.data.gov.au/dataset/{datasetID}[/{class}](/#){individualID}
+http://linked.data.gov.au/dataset/{datasetID}/{collectionID}
 ```
-_**N.B.** If `{class}` is included within the URI then the classification of the item must be known when the identifier is assigned.
-Some individuals are members of more than one class, so the appearance of a single `{class}` in the identifier means that the identifier might be ambiguous.
-An individual may be re-classified after assignment of its identifier, so this may impact URI assignment for some lifecycle transitions._
+In Loc-I cache all individuals from a class are allocated to a _collection_ for that class with the URI `http://linked.data.gov.au/dataset/{datasetID}/{collectionID}`. 
+This is used for paging in [pyLDAPI](https://github.com/RDFLib/pyLDAPI). 
+
+#### Item
+Individual [items in a dataset](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#61-dataset-pid-uri-pattern) (such as geographic features or entities) are denoted by a URI which is an extension of the dataset      URI or collection URI, following the pattern:
+```
+http://linked.data.gov.au/dataset/{datasetID}[/{collectionID}](/#){individualID}
+```
+
+_**N.B.** If `{collectionID}` corresponds with a class name, the classification of the item must be known when the identifier is assigned.
+Some individuals are members of more than one class, so a single `{collectionID}` can make the identifier ambiguous or non-unique, and can compromise some lifecycle transitions (e.g. re-classification of an individual feature)._
 
 ## Loc-I dataset patterns
 ### Ontologies
@@ -48,12 +59,8 @@ separator | `/` | `#` | `#`
 path element | ASGS | G-NAF | GeoFabric 
 --- | --- | --- | --- 
 `{datasetID}` | `asgs2016` | `gnaf` | `geofabric` 
-`{class}` | **lowercase** | **lowerCamelCase** | **lowercase** 
+`{collectionID}` | **lowercase class name** | **lowerCamelCase class name** | **lowercase class name** 
 separator | `/` | `/` | `/`
-item identifier | ASGS ID | OpenGNAF ID | Geofabric ID 
-
-In Loc-I cache all individuals from a class are allocated to a _collection_ or _bag_ for that class with the URI `http://linked.data.gov.au/dataset/{datasetID}/{class}`. 
-This is used for paging in [pyLDAPI](https://github.com/RDFLib/pyLDAPI). 
 
 ### ASGS Summary and examples
 
@@ -67,7 +74,7 @@ http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel4/207 | http://li
 http://linked.data.gov.au/dataset/asgs2016/stateorterritory/2 | http://linked.data.gov.au/def/asgs#StateOrTerritory | http://linked.data.gov.au/dataset/asgs2016/stateorterritory 
 http://linked.data.gov.au/dataset/asgs2016/australia/036 | http://linked.data.gov.au/def/asgs#Country | http://linked.data.gov.au/dataset/asgs2016/australia  
 
-Note: in the last line, for the SAL6 'Australia' the _individual_ and _register_ URIs use /australia/ rather than the _class name_ i.e. /country/ . This follows a [pattern](https://www.abs.gov.au/websitedbs/D3310114.nsf/4a256353001af3ed4b2562bb00121564/c453c497aadde71cca2576d300026a38/Body/0.D64!OpenElement&FieldElemFormat=jpg) inherited from the [ASGS reference](https://www.abs.gov.au/websitedbs/D3310114.nsf/home/Australian+Statistical+Geography+Standard+(ASGS)). 
+Note: in the last line, for the SAL6 'Australia' the _individual_ and _collection_ URIs use /australia/ rather than the _class name_ i.e. /country/ . This follows a [pattern](https://www.abs.gov.au/websitedbs/D3310114.nsf/4a256353001af3ed4b2562bb00121564/c453c497aadde71cca2576d300026a38/Body/0.D64!OpenElement&FieldElemFormat=jpg) inherited from the [ASGS reference](https://www.abs.gov.au/websitedbs/D3310114.nsf/home/Australian+Statistical+Geography+Standard+(ASGS)). 
 
 ### G-NAF Summary and examples
 
