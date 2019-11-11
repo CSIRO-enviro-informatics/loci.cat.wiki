@@ -1,9 +1,11 @@
 The recently released [OGC API - Features - Part 1: Core](http://www.opengis.net/doc/IS/ogcapi-features-1/1.0) specifies a set of URI patterns for accessing features.
 
 ## Terminology
-feature = individual item
+* feature = individual item
+* collection = dataset
 
-collection = dataset
+## Schemas
+Response structure is defined in a [set of YAML patterns](http://schemas.opengis.net/ogcapi/features/part1/1.0/openapi/schemas/)
 
 ## URI patterns
  Item | relative URI | response
