@@ -45,8 +45,8 @@ Individual [items in a dataset](https://github.com/AGLDWG/guidelines/blob/master
 http://linked.data.gov.au/dataset/{datasetID}[/{collectionID}](/#){individualID}
 ```
 
-_**N.B.** If `{collectionID}` corresponds with a class name, the classification of the item must be known when the identifier is assigned.
-Some individuals are members of more than one class, so a single `{collectionID}` can make the identifier ambiguous or non-unique, and can compromise some lifecycle transitions (e.g. re-classification of an individual feature)._
+_**N.B.** If the optional `/{collectionID}` path element is included, and corresponds with a class name, then the classification of each item must be known when the identifier is assigned, and can compromise some lifecycle transitions (e.g. re-classification of an individual feature).
+Furthermore, since some individuals are members of more than one class, a single `{collectionID}` can make the identifier ambiguous or non-unique. _
 
 ## Loc-I dataset patterns
 ### Ontologies
