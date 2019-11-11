@@ -45,8 +45,11 @@ Individual [items in a dataset](https://github.com/AGLDWG/guidelines/blob/master
 http://linked.data.gov.au/dataset/{datasetID}[/{collectionID}](/#){individualID}
 ```
 
-_**N.B.** If the optional `/{collectionID}` path element is included, and corresponds with a class name, then the classification of each item must be known when the identifier is assigned, and can compromise some lifecycle transitions (e.g. re-classification of an individual feature).
-Furthermore, since some individuals are members of more than one class, a single `{collectionID}` can make the identifier ambiguous or non-unique. _
+**N.B.** If the optional `/{collectionID}` path element is included, and corresponds with a class name, then the classification of each item must be known when the identifier is assigned, and can compromise some lifecycle transitions (e.g. re-classification of an individual feature).
+Furthermore, since some individuals are members of more than one class, a single `{collectionID}` can make the identifier ambiguous or non-unique.
+
+## OGC API
+THe recently released [OGC API for Features](http://www.opengis.net/doc/IS/ogcapi-features-1/1.0) has similar URI patterns, but with different keywords and a slightly deeper structure - see summary at https://github.com/CSIRO-enviro-informatics/loci.cat/wiki/OGC-API-patterns
 
 ## Loc-I dataset patterns
 ### Ontologies
