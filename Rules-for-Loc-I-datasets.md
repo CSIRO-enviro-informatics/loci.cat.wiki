@@ -18,18 +18,18 @@ Loc-I names in the linked.data.gov.au domain must follow the [AGLDWG URI Guideli
 
 ### Definitions
 
-The [URI pattern for a definition](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#Definitional) (class, concept, controlled-vocabulary or vocabulary item) is:
+The [URI pattern for a _definition_](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#Definitional) (i.e. a class, concept, controlled-vocabulary or vocabulary item) is:
 ```
 http://linked.data.gov.au/def/{scope}(/#){defID}
 ```
 
 ### Datasets
 
-The [URI pattern for a dataset as a whole](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#61-dataset-pid-uri-pattern) is:
+The URI pattern for a [dataset as a whole](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#61-dataset-pid-uri-pattern) is:
 ```
 http://linked.data.gov.au/dataset/{datasetID}
 ```
-and for [individual items in a dataset](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#61-dataset-pid-uri-pattern) is:
+Individual [items in a dataset](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md#61-dataset-pid-uri-pattern) (such as geographic features or entities) are denoted by a URI which is an extension of the dataset      URI, following the pattern:
 ```
 http://linked.data.gov.au/dataset/{datasetID}[/{class}](/#){individualID}
 ```
@@ -37,7 +37,7 @@ Note that the `/{class}` path element is optional.
 
 Note that either `/` or `#` separates the base URI from the `{individualID}`.
 
-_If the `{class}` is included within the URI then the classification of the item must be known when the identifier is assigned.
+_If `{class}` is included within the URI then the classification of the item must be known when the identifier is assigned.
 Some individuals are members of more than one class, so the appearance of a single `{class}` in the identifier means that the identifier might be ambiguous.
 An individual may be re-classified after assignment of its identifier, so this may impact URI assignment for some lifecycle transitions._
 
@@ -58,6 +58,7 @@ The value for `{defID}` is the class- or property-name.
 
 ASGS is redefined following each Australian census, so the ASGS dataset is intrinsically timestamped. 
 Therefore the relevant census **year**  is included in the dataset identifier. 
+The period of validity of each ASGS release is 
 
 The token for `{datasetID}` for the 2016 ASGS is `asgs2016`. 
 
