@@ -53,13 +53,14 @@ Some individuals are members of more than one class, so a single `{collectionID}
 path element | ASGS | G-NAF | GeoFabric 
 --- | --- | --- | --- 
 `{scope}` | `asgs` | `gnaf` | `geofabric`
-separator | `/` | `#` | `#` 
+separator | `#` | `#` | `#` 
+`{defID}` | `MeshBlock` `StatisticalAreaLevel1` `StatisticalAreaLevel2` `StatisticalAreaLevel3` `StatisticalAreaLevel4` `StateOrTerritory` `Country` | `Address` `StreetLocality` `Locality` | `ContractedCatchment` `DrainageDivision` `RiverRegion` 
 
 ### Data
 path element | ASGS | G-NAF | GeoFabric 
 --- | --- | --- | --- 
 `{datasetID}` | `asgs2016` | `gnaf` | `geofabric` 
-`{collectionID}` | **lowercase class name** | **lowerCamelCase class name** | **lowercase class name** 
+`{collectionID}` | **lowercase** `meshblock` `statisticalarealevel1` `statisticalarealevel2` `statisticalarealevel3` `statisticalarealevel4` `stateorterritory` `australia` | **lowerCamelCase** `address` `streetLocality` `locality` | **lowercase** `contractedcatchment` `drainagedivision` `riverregion`
 separator | `/` | `/` | `/`
 
 ### ASGS Summary and examples
