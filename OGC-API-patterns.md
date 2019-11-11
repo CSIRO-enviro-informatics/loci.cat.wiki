@@ -9,7 +9,7 @@ Response structure is defined in a [set of YAML patterns](http://schemas.opengis
 
 ## URI patterns
  Item | relative URI | response + example
- --- | --- | --- | ---
+ --- | --- | --- 
 [Overall service](http://docs.opengeospatial.org/is/17-069r3/17-069r3.html#_api_landing_page) | `/` | [Landing page](https://geo.weather.gc.ca/geomet/features/)
 [API description](http://docs.opengeospatial.org/is/17-069r3/17-069r3.html#_api_definition_2) | `/api` | [Swagger with API details](https://geo.weather.gc.ca/geomet/features/api)
 [Conformance](http://docs.opengeospatial.org/is/17-069r3/17-069r3.html#_declaration_of_conformance_classes) | `/conformance` | [List of conformance classes implemented by this service](https://geo.weather.gc.ca/geomet/features/conformance)
