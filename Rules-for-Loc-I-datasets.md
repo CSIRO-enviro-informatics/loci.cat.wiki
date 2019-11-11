@@ -54,7 +54,7 @@ path element | ASGS | G-NAF | GeoFabric
 --- | --- | --- | --- 
 `{scope}` | `asgs` | `gnaf` | `geofabric`
 separator | `#` | `#` | `#` 
-`{defID}` | `MeshBlock` `StatisticalAreaLevel1` `StatisticalAreaLevel2` `StatisticalAreaLevel3` `StatisticalAreaLevel4` `StateOrTerritory` `Country` | `Address` `StreetLocality` `Locality` | `ContractedCatchment` `DrainageDivision` `RiverRegion` 
+`{defID}` | **Loc-I classes:**<br/> `MeshBlock` `StatisticalAreaLevel1` `StatisticalAreaLevel2` `StatisticalAreaLevel3` `StatisticalAreaLevel4` `StateOrTerritory` `Country` | **Loc-I classes:**<br/> `Address` `StreetLocality` `Locality` | **Loc-I classes:**<br/> `ContractedCatchment` `DrainageDivision` `RiverRegion` 
 
 ### Data
 path element | ASGS | G-NAF | GeoFabric 
