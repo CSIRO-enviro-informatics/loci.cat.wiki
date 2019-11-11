@@ -60,7 +60,7 @@ separator | `#` | `#` | `#`
 path element | ASGS | G-NAF | GeoFabric 
 --- | --- | --- | --- 
 `{datasetID}` | `asgs2016` | `gnaf` | `geofabric` 
-`{collectionID}` | **lowercase** `meshblock` `statisticalarealevel1` `statisticalarealevel2` `statisticalarealevel3` `statisticalarealevel4` `stateorterritory` `australia` | **lowerCamelCase** `address` `streetLocality` `locality` | **lowercase** `contractedcatchment` `drainagedivision` `riverregion`
+`{collectionID}` | **lowercase**<br/> `meshblock` `statisticalarealevel1` `statisticalarealevel2` `statisticalarealevel3` `statisticalarealevel4` `stateorterritory` `australia` | **lowerCamelCase**<br/> `address` `streetLocality` `locality` | **lowercase**<br/> `contractedcatchment` `drainagedivision` `riverregion`
 separator | `/` | `/` | `/`
 
 ### ASGS Summary and examples
