@@ -53,7 +53,7 @@ separator | `/` | `/` | `/`
 item identifier | ASGS ID | OpenGNAF ID | Geofabric ID 
 
 In Loc-I cache all individuals from a class are allocated to a _collection_ or _bag_ for that class with the URI `http://linked.data.gov.au/dataset/{datasetID}/{class}`. 
-This is used for paging in pyLDAPI. 
+This is used for paging in [pyLDAPI](https://github.com/RDFLib/pyLDAPI). 
 
 ### ASGS Summary and examples
 
