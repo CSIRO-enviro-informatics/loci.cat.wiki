@@ -7,6 +7,8 @@ The recently released [OGC API - Features - Part 1: Core](http://www.opengis.net
 ## Schemas
 Response structure is defined in a [set of YAML patterns](http://schemas.opengis.net/ogcapi/features/part1/1.0/openapi/schemas/)
 
+Note that the response must be provided in HTML and JSON, other formats optional. 
+
 ## URI patterns
  Item | relative URI | response + example
  --- | --- | --- 
@@ -17,5 +19,3 @@ Response structure is defined in a [set of YAML patterns](http://schemas.opengis
 [Specific collection](http://docs.opengeospatial.org/is/17-069r3/17-069r3.html#_collection_) | `/collections/{collectionId}` | [Description of a collection (but not including the members)](https://geo.weather.gc.ca/geomet/features/collections/climate-stations)
 [Features](http://docs.opengeospatial.org/is/17-069r3/17-069r3.html#_items_) | `/collections/{collectionId}/items` | [List of members of a collection](https://geo.weather.gc.ca/geomet/features/collections/climate-stations/items)
 [Specific feature](http://docs.opengeospatial.org/is/17-069r3/17-069r3.html#_feature_) | `/collections/{collectionId}/items/{featureId}` | [Description of a feature](https://geo.weather.gc.ca/geomet/features/collections/climate-stations/items/1128958)
-
-Note that the response must be provided in HTML and JSON, other formats optional. 
