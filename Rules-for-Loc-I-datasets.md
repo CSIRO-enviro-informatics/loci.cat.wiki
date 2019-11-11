@@ -33,44 +33,29 @@ Individual [items in a dataset](https://github.com/AGLDWG/guidelines/blob/master
 ```
 http://linked.data.gov.au/dataset/{datasetID}[/{class}](/#){individualID}
 ```
-Note that the `/{class}` path element is optional.
-
-Note that either `/` or `#` separates the base URI from the `{individualID}`.
-
 _If `{class}` is included within the URI then the classification of the item must be known when the identifier is assigned.
 Some individuals are members of more than one class, so the appearance of a single `{class}` in the identifier means that the identifier might be ambiguous.
 An individual may be re-classified after assignment of its identifier, so this may impact URI assignment for some lifecycle transitions._
 
-## ASGS data
-
-### Definitions
-
-Classes and properties for ASGS are defined in the [ASGS Ontology](http://www.linked.data.gov.au/def/asgs). 
-The base uri for this ontology is `http://www.linked.data.gov.au/def/asgs#`. 
-
-The token for `{scope}` is `asgs`. 
-
-The separator to the `{defID}` is `#`. 
-
-The value for `{defID}` is the class- or property-name. 
+## Loc-I dataset patterns
+### Ontologies
+path element | ASGS | G-NAF | GeoFabric 
+--- | --- | --- | --- 
+`{scope}` | `asgs` | `gnaf` | `geofabric`
+separator | `/` | `#` | `#` 
 
 ### Data
+path element | ASGS | G-NAF | GeoFabric 
+--- | --- | --- | --- 
+`{datasetID}` | `asgs2016` | `gnaf` | `geofabric` 
+`{class}` | **lowercase** | **lowerCamelCase** | **lowercase** 
+separator | `/` | `/` | `/`
+item identifier | ASGS ID | OpenGNAF ID | Geofabric ID 
 
-ASGS is redefined following each Australian census, so the ASGS dataset is intrinsically timestamped. 
-Therefore the relevant census **year**  is included in the dataset identifier. 
-The period of validity of each ASGS release is 
-
-The token for `{datasetID}` for the 2016 ASGS is `asgs2016`. 
-
-The token for `{class}` is the class-name from the [ASGS Ontology](http://www.linked.data.gov.au/def/asgs/), converted to **all lower-case**. 
-
-The separator to the `{individualID}` is `/`. 
-
-The token for `{individualID}` is the original identifier from the ASGS for each individual (feature).   
-
-In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
-The ASGS registers are denoted `http://linked.data.gov.au/dataset/asgs2016/{class-name}`. 
-The membership predicate is `reg:register`. 
+In addition, within the Loc-I cache all individuals from a class are allocated to a collection or bag for that class which is used for paging in pyLDAPI. 
+The ASGS collections are denoted `http://linked.data.gov.au/dataset/asgs2016/{class-name}`. 
+The G-NAF collections are denoted `http://linked.data.gov.au/dataset/gnaf/{class-name}`. 
+The Geofabric collections are denoted `http://linked.data.gov.au/dataset/geofabric/{class-name}`. 
 
 ### ASGS Summary and examples
 
@@ -86,35 +71,6 @@ The membership predicate is `reg:register`.
 
 Note: in the last line, for the SAL6 'Australia' the _individual_ and _register_ URIs use /australia/ rather than the _class name_ i.e. /country/ . This follows a pattern inherited from the ASGS reference. 
 
-## G-NAF data
-
-### Definitions
-
-Classes and properties for G-NAF are defined in the [G-NAF Ontology](http://www.linked.data.gov.au/def/gnaf). 
-The base uri for this ontology is `http://www.linked.data.gov.au/def/gnaf#`. 
-
-The token for `{scope}` is `gnaf`. 
-
-The separator to the `{defID}` is `#`. 
-
-The value for `{defID}` is the class- or property-name. 
-
-### Data
-
-G-NAF is continuously updated, but identifiers within Open-G-NAF are maintained across updates, or retired and not re-used.  
-
-The token for `{datasetID}` is `gnaf`. 
-
-The token for `{class}` is the class-name from the [G-NAF Ontology](http://www.linked.data.gov.au/def/gnaf/), converted to **lowerCamelCase**. 
-
-The separator to the `{individualID}` is `/`. 
-
-The token for `{individualID}` is the original identifier from Open-G-NAF for each individual (feature).   
-
-In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
-The G-NAF registers are denoted `http://linked.data.gov.au/dataset/gnaf/{class-name}`. 
-The membership predicate is `reg:register`. 
-
 ### G-NAF Summary and examples
 
  Example individual | Class | Register |
@@ -122,35 +78,6 @@ The membership predicate is `reg:register`.
  http://linked.data.gov.au/dataset/gnaf/address/GAACT714845933 | http://linked.data.gov.au/def/gnaf#Address| http://linked.data.gov.au/dataset/gnaf/address 
  http://linked.data.gov.au/dataset/gnaf/streetLocality/NSW2856338 | http://linked.data.gov.au/def/gnaf#StreetLocality | http://linked.data.gov.au/dataset/gnaf/streetLocality 
  http://linked.data.gov.au/dataset/gnaf/locality/198023 | http://linked.data.gov.au/def/asgs#Locality| http://linked.data.gov.au/dataset/gnaf/locality 
-
-## Hydrologic Geofabric data
-
-### Definitions
-
-Classes and properties for Hydrologic Geofabric are defined in the [Geofabric Ontology](http://www.linked.data.gov.au/def/geofabric). 
-The base uri for this ontology is `http://www.linked.data.gov.au/def/geofabric#`. 
-
-The token for `{scope}` is `geofabric`. 
-
-The separator to the `{defID}` is `#`. 
-
-The value for `{defID}` is the class- or property-name. 
-
-### Data
-
-GeoFabric is updated at irregular intervals, but identifiers within Geofabric are maintained across updates, or retired and not re-used.  
-
-The token for `{datasetID}` is `geofabric`. 
-
-The token for `{class}` is the class-name from the [Geofabric Ontology](http://www.linked.data.gov.au/def/geofabric/), converted to **all lower case**. 
-
-The separator to the `{individualID}` is `/`. 
-
-The token for `{individualID}` is the original identifier from the Geofabric data for each individual (feature).   
-
-In addition, within the Loc-I cache all individuals from a class are allocated to a collection or register for that class. 
-The Geofabric registers are denoted `http://linked.data.gov.au/dataset/geofabric/{class-name}`. 
-The membership predicate is `reg:register`. 
 
 ### Geofabric Summary and examples
 
