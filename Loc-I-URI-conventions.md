@@ -1,5 +1,3 @@
-# Loc-I URI conventions
-
 ## Conformance to AGLDWG guidelines
 
 Loc-I names in the linked.data.gov.au domain must follow the [AGLDWG URI Guideline](https://github.com/AGLDWG/guidelines/blob/master/PID-URI-Guidelines-v2.0.md).
