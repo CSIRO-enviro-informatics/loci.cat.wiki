@@ -7,7 +7,7 @@ Contents
 * [Fields to include for Loc-I feature instance](#fields-to-include-for-loc-i-feature-instances)
 * [Topology rules and standardisation](#topology-rules-and-standardisation)
 
-# Fields to include for Loc-I Feature instances
+## Fields to include for Loc-I Feature instances
 
 * geosparql:hasGeometry (even if it is just a point)
   * geosparql:defaultGeometry (probably a point or a bbox)
@@ -16,6 +16,6 @@ Contents
 * LocI Feature type (use rdf:type to indicate class from the relevant ontology, or dct:type otherwise)
 
 
-# Topology rules and standardisation
+## Topology rules and standardisation
 
 TBC
