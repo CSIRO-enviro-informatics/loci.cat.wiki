@@ -1,20 +1,27 @@
 # Rules for Loc-I datasets
 
-This page describes rules for datasets to be Loc-I conformant. Conforming to these rules will enable datasets to be integrated in the Loc-I index.
+This page describes rules for datasets to be Loc-I conformant. 
+Conforming to these rules will enable datasets to be integrated in the Loc-I index.
 
 Contents
-* [URI Naming conventions](Loc-I-URI-conventions)
-* [Fields to include for Loc-I feature instance](#fields-to-include-for-loc-i-feature-instances)
+* [Fields to include for Loc-I feature instance](#required-fields-for-loc-i-feature-instances)
 * [Topology rules and standardisation](#topology-rules-and-standardisation)
+See also
+* [URI Naming conventions](Loc-I-URI-conventions)
 
-## Fields to include for Loc-I Feature instances
+## Required fields for Loc-I Feature instances
+### Mandatory properties
 
-* geosparql:hasGeometry (even if it is just a point)
-  * geosparql:defaultGeometry (probably a point or a bbox)
-* rdfs:label
-* rdfs:comment (optional)
-* LocI Feature type (use rdf:type to indicate class from the relevant ontology, or dct:type otherwise)
+* `rdf:type` whose value should be a sub-class of `geo:Feature`
+* `geo:hasGeometry` whose value is a `geo:Geometry` - but it is recommended that a specific geometry type from SF, such as `sf:Point`, `sf:LineString`, `sf:MultiSurface` etc be used to help client applications 
 
+### Optional but recommended properties
+
+* `rdfs:label` 
+* `geo:defaultGeometry` for portrayal
+* `dct:identifier` for the localName, which will typically be the last piece of the URI
+* `geo:sfWithin` `geo:sfContains` `geo:sfOverlaps` for spatial relationships to other features in the same dataset
+* `geox:hasArea` to support re-apportionment operations
 
 ## Topology rules and standardisation
 
