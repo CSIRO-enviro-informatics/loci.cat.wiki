@@ -54,6 +54,9 @@ See also
 ```
 
 #### Initial simplification
+1. `asgs:category` changed to a `owl:ObjectProperty` whose object is a URI denoting a concept
+2. `asgs:mbCode2016` replaced by generic `asgs:code` with a string datatype
+3. `asgs:isStatisticalAreaLevel1Of` replaced by a `asgs:contains` and matching `asgs:within` 
 ```
 
 <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000_1>
