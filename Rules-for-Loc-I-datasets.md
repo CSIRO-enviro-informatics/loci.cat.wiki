@@ -62,7 +62,7 @@ See also
 3. `asgs:isStatisticalAreaLevel1Of` replaced by a `asgs:contains` and matching `asgs:within` 
 ```
 
-<http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000_1>
+<http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000>
   rdf:type asgs:MeshBlock ;
   rdf:type geo:Feature ;
   asgs:category mbcat:primary-production ;
@@ -97,7 +97,7 @@ See also
 3. `asgs:contains` and `asgs:within` &rarr; `geo:sfContains` and `geo:sfWithin`
 
 ```
-<http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000_2>
+<http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000>
   rdf:type asgs:MeshBlock ;
   rdf:type geo:Feature ;
   geox:hasAreaM2 [
@@ -118,7 +118,7 @@ See also
   geo:sfWithin <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801> ;
 .
 
-<http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801_2>
+<http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801>
   rdf:type asgs:StatisticalAreaLevel1 ;
   rdf:type geo:Feature ;
   dcterms:identifier "20503108801"^^asgs-id:sa1Maincode2016 ;
