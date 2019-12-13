@@ -126,7 +126,7 @@ See also
   geo:sfContains <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> ;
 .
 ```
-#### Externalize geometry
+#### Externalize the geometry
 4. geometry blank-node &rarr; URI 
 ```
 <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000>
