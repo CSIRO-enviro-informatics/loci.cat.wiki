@@ -50,7 +50,10 @@ See also
 <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801>
   rdf:type asgs:StatisticalAreaLevel1 ;
   rdf:type geo:Feature ;
-  asgs:isStatisticalAreaLevel1Of <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> .
+  asgs:isStatisticalAreaLevel1Of <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> ;
+  asgs:sa1Maincode2016 "20503108801" ;
+  asgs:statisticalArea1Sa111DigitCode "20503108801" ;
+.
 ```
 
 #### Initial simplification
@@ -82,8 +85,46 @@ See also
 <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801>
   rdf:type asgs:StatisticalAreaLevel1 ;
   rdf:type geo:Feature ;
-  asgs:contains <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> .
+  asgs:code "20503108801"^^asgs-id:sa1Maincode2016 ;
+  asgs:code "20503108801"^^asgs-id:statisticalArea1Sa111DigitCode ;
+  asgs:contains <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> ;
+.
+```
 
+#### replace ASGS properties with generic ones
+1. `asgs:category` &rarr; `dcterms:type`
+2. `asgs:code` &rarr; `dcterms:identifier`
+3. `asgs:contains` and `asgs:within` &rarr; `geo:sfContains` and `geo:sfWithin`
+
+```
+<http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000_2>
+  rdf:type asgs:MeshBlock ;
+  rdf:type geo:Feature ;
+  geox:hasAreaM2 [
+      data:value 58387600.000000007450580596923828125 ;
+      qb4st:crs <http://www.opengis.net/def/crs/EPSG/0/3577> ;
+    ] ;
+  geox:hasAreaM2 [
+      data:value 95157257.606680378 ;
+      qb4st:crs <http://www.opengis.net/def/crs/EPSG/0/3857> ;
+    ] ;
+  dcterms:identifier "20663970000"^^asgs-id:mbCode2016 ;
+  dcterms:type mbcat:primary-production ;
+  geo:hasGeometry [
+      rdf:type geo:Geometry ;
+      geo:asGML """<gml:MultiSurface 
+"""^^geo:gmlLiteral ;
+    ] ;
+  geo:sfWithin <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801> ;
+.
+
+<http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801_2>
+  rdf:type asgs:StatisticalAreaLevel1 ;
+  rdf:type geo:Feature ;
+  dcterms:identifier "20503108801"^^asgs-id:sa1Maincode2016 ;
+  dcterms:identifier "20503108801"^^asgs-id:statisticalArea1Sa111DigitCode ;
+  geo:sfContains <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> ;
+.
 ```
 ## Topology rules and standardisation
 
