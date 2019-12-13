@@ -25,7 +25,7 @@ See also
 
 ## Examples
 ### ASGS
-#### Original
+#### Original ontology
 ```
 <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000>
   rdf:type asgs:MeshBlock ;
@@ -126,6 +126,36 @@ See also
   geo:sfContains <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> ;
 .
 ```
+#### Externalize geometry
+4. For geometry value, replace blank-node with a URI 
+```
+<http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000>
+  rdf:type asgs:MeshBlock ;
+  rdf:type geo:Feature ;
+  geox:hasAreaM2 [
+      data:value 58387600.000000007450580596923828125 ;
+      qb4st:crs <http://www.opengis.net/def/crs/EPSG/0/3577> ;
+    ] ;
+  geox:hasAreaM2 [
+      data:value 95157257.606680378 ;
+      qb4st:crs <http://www.opengis.net/def/crs/EPSG/0/3857> ;
+    ] ;
+  dcterms:identifier "20663970000"^^asgs-id:mbCode2016 ;
+  dcterms:type mbcat:primary-production ;
+  geo:hasGeometry <http://linked.data.gov.au/dataset/asgs2016-geometry/20663970000> ;
+  geo:sfWithin <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801> ;
+.
+
+<http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801>
+  rdf:type asgs:StatisticalAreaLevel1 ;
+  rdf:type geo:Feature ;
+  dcterms:identifier "20503108801"^^asgs-id:sa1Maincode2016 ;
+  dcterms:identifier "20503108801"^^asgs-id:statisticalArea1Sa111DigitCode ;
+  geo:hasGeometry <http://linked.data.gov.au/dataset/asgs2016-geometry/20503108801> ;
+  geo:sfContains <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> ;
+.
+```
+
 ## Topology rules and standardisation
 
 TBC
