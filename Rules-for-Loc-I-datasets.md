@@ -60,6 +60,7 @@ See also
 1. `asgs:category` changed to a `owl:ObjectProperty` whose object is a URI denoting a concept
 2. `asgs:mbCode2016` replaced by generic `asgs:code` with a string datatype
 3. `asgs:isStatisticalAreaLevel1Of` replaced by a `asgs:contains` and matching `asgs:within` 
+4. type of geometry is explicit
 ```
 
 <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000>
@@ -77,7 +78,7 @@ See also
       ns21:crs <http://www.opengis.net/def/crs/EPSG/0/3857> ;
     ] ;
   geo:hasGeometry [
-      rdf:type geo:Geometry ;
+      rdf:type sf:MultiSurface ;
       geo:asGML """<gml:MultiSurface ..."""^^geo:gmlLiteral ;
     ] ;
 .
@@ -111,7 +112,7 @@ See also
   dcterms:identifier "20663970000"^^asgs-id:mbCode2016 ;
   dcterms:type mbcat:primary-production ;
   geo:hasGeometry [
-      rdf:type geo:Geometry ;
+      rdf:type sf:MultiSurface ;
       geo:asGML """<gml:MultiSurface ..."""^^geo:gmlLiteral ;
     ] ;
   geo:sfWithin <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801> ;
@@ -126,7 +127,7 @@ See also
 .
 ```
 #### Externalize geometry
-4. For geometry value, replace blank-node with a URI 
+4. geometry blank-node &rarr; URI 
 ```
 <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000>
   rdf:type asgs:MeshBlock ;
