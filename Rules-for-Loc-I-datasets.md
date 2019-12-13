@@ -23,6 +23,65 @@ See also
 * `geo:sfWithin` `geo:sfContains` `geo:sfOverlaps` for spatial relationships to other features in the same dataset
 * `geox:hasArea` to support re-apportionment operations
 
+## Examples
+### ASGS
+#### Original
+```
+<http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000>
+  rdf:type asgs:MeshBlock ;
+  rdf:type geo:Feature ;
+  asgs:category "Primary Production" ;
+  asgs:mbCode2016 "20663970000" ;
+  geox:hasAreaM2 [
+      data:value 58387600.000000007450580596923828125 ;
+      ns21:crs <http://www.opengis.net/def/crs/EPSG/0/3577> ;
+    ] ;
+  geox:hasAreaM2 [
+      data:value 95157257.606680378 ;
+      ns21:crs <http://www.opengis.net/def/crs/EPSG/0/3857> ;
+    ] ;
+  reg:register <http://linked.data.gov.au/dataset/asgs2016/meshblock/> ;
+  geo:hasGeometry [
+      rdf:type geo:Geometry ;
+      geo:asGML """<gml:MultiSurface ..."""^^geo:gmlLiteral ;
+    ] ;
+.
+
+<http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801>
+  rdf:type asgs:StatisticalAreaLevel1 ;
+  rdf:type geo:Feature ;
+  asgs:isStatisticalAreaLevel1Of <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> .
+```
+
+#### Initial simplification
+```
+
+<http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000_1>
+  rdf:type asgs:MeshBlock ;
+  rdf:type geo:Feature ;
+  asgs:category mbcat:primary-production ;
+  asgs:code "20663970000"^^asgs-id:mbCode2016 ;
+  asgs:within <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801> ;
+  geox:hasAreaM2 [
+      data:value 58387600.000000007450580596923828125 ;
+      ns21:crs <http://www.opengis.net/def/crs/EPSG/0/3577> ;
+    ] ;
+  geox:hasAreaM2 [
+      data:value 95157257.606680378 ;
+      ns21:crs <http://www.opengis.net/def/crs/EPSG/0/3857> ;
+    ] ;
+  geo:hasGeometry [
+      rdf:type geo:Geometry ;
+      geo:asGML """<gml:MultiSurface ..."""^^geo:gmlLiteral ;
+    ] ;
+.
+
+<http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801>
+  rdf:type asgs:StatisticalAreaLevel1 ;
+  rdf:type geo:Feature ;
+  asgs:contains <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> .
+
+```
 ## Topology rules and standardisation
 
 TBC
