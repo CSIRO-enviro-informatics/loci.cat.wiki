@@ -145,7 +145,7 @@ It is proposed to revise the original ontologies to use elements from these voca
 ```
 
 ### G-NAF
-
+#### Original from test dataset
 ```
 <http://linked.data.gov.au/dataset/gnaf-2016-05/address/GAVIC411436309>
   rdf:type gnaf:Address ;
@@ -174,7 +174,7 @@ It is proposed to revise the original ontologies to use elements from these voca
   rdfs:label "Address GAVIC411436309 of Rural type" ;
 .
 ```
-Minor simplifications: 
+#### Minor simplifications: 
 1. `gnaf:gnafType` &rarr; `dcterms:type`
 2. `gnaf:hasDateCreated` &rarr; `dcterms:created` and `gnaf:hasDateLastModified` &rarr; `dcterms:modified`
 3. add `dcterms:identifier` for the G-NAF identifier
@@ -204,6 +204,32 @@ Minor simplifications:
       geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/4283> POINT(145.35714361 -38.34785008)"^^geo:wktLiteral ;
       rdfs:label "Property Access Point Setback" ;
     ] ;
+  rdfs:comment "1 Mcleod Road, French Island, VIC 3921" ;
+  rdfs:label "Address GAVIC411436309 of Rural type" ;
+.
+```
+#### Externalize the geometry
+4. geometry blank-node &rarr; URI 
+```
+<http://linked.data.gov.au/dataset/gnaf-2016-05/address/GAVIC411436309>
+  rdf:type gnaf:Address ;
+  gnaf:hasAddressPrimary <http://linked.data.gov.au/dataset/gnaf-2016-05/address/GAVIC425683387> ;
+  gnaf:hasAddressSite <http://linked.data.gov.au/dataset/gnaf-2016-05/addressSite/411591483> ;
+  gnaf:hasGnafConfidence <http://gnafld.net/def/gnaf/GnafConfidence_1> ;
+  gnaf:hasLocality <http://linked.data.gov.au/dataset/gnaf-2016-05/locality/VIC943> ;
+  gnaf:hasNumber [
+      rdf:type gnaf:Number ;
+      gnaf:gnafType <http://linked.data.gov.au/def/gnaf/code/NumberTypes#FirstStreet> ;
+      prov:value 1 ;
+    ] ;
+  gnaf:hasPostcode 3921 ;
+  gnaf:hasState <http://www.geonames.org/2145234> ;
+  gnaf:hasStreetLocality <http://linked.data.gov.au/dataset/gnaf-2016-05/streetLocality/VIC2021622> ;
+  dcterms:created "2015-07-27"^^xsd:date ;
+  dcterms:identifier "GAVIC411436309" ;
+  dcterms:modified "2016-04-28"^^xsd:date ;
+  dcterms:type <http://gnafld.net/def/gnaf/code/AddressTypes#Rural> ;
+  geo:hasGeometry <http://linked.data.gov.au/dataset/loci-geometry/gnaf/GAVIC411436309> ;
   rdfs:comment "1 Mcleod Road, French Island, VIC 3921" ;
   rdfs:label "Address GAVIC411436309 of Rural type" ;
 .
