@@ -9,6 +9,7 @@ This issue is particularly significant in the context of developing [rules for L
 - [GeoSPARQL](http://www.opengis.net/ont/geosparql) and [Simple Features](http://www.opengis.net/ont/sf)
 - [AGLDWG Datatypes](http://linked.data.gov.au/def/datatype/) 
 
+It is proposed to revise the original ontologies to use elements from these vocabularies in preference to defining new elements wherever possible, and in particular so that all Loc-I datasets can follow a common core model as described in https://github.com/CSIRO-enviro-informatics/loci.cat/wiki/Rules-for-Loc-I-datasets . We have started this process by refactoring the [ASGS Ontology](https://github.com/AGLDWG/asgs-ont) . Conversion of the original data from the cache to the preferred pattern is illustrated by the examples below: 
 
 ## Examples
 ### ASGS
