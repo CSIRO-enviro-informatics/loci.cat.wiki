@@ -112,8 +112,7 @@ See also
   dcterms:type mbcat:primary-production ;
   geo:hasGeometry [
       rdf:type geo:Geometry ;
-      geo:asGML """<gml:MultiSurface 
-"""^^geo:gmlLiteral ;
+      geo:asGML """<gml:MultiSurface ..."""^^geo:gmlLiteral ;
     ] ;
   geo:sfWithin <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801> ;
 .
