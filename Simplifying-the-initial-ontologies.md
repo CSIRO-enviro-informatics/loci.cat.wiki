@@ -262,7 +262,7 @@ It is proposed to revise the original ontologies to use elements from these voca
 .
 ```
 #### Minor regularization
-1. `reg:register` &rarr; `loci:isMemberOf` 
+1. `reg:register` &rarr; `loci:isMemberOf` and inverse 
 2. add explicit `geo:hasGeometry` link to geometry service
 ```
 <http://linked.data.gov.au/dataset/geofabric/contractedcatchment/12101547>
