@@ -289,4 +289,7 @@ It is proposed to revise the original ontologies to use elements from these voca
   geo:sfWithin <http://linked.data.gov.au/dataset/geofabric/drainagedivision/9400210> ;
   geo:sfWithin <http://linked.data.gov.au/dataset/geofabric/riverregion/9400345> ;
 .
+
+<http://linked.data.gov.au/dataset/geofabric/contractedcatchment/> rdfs:member <http://linked.data.gov.au/dataset/geofabric/contractedcatchment/12101547> .
+
 ```
