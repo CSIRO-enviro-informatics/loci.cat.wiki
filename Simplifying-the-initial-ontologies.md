@@ -234,3 +234,59 @@ It is proposed to revise the original ontologies to use elements from these voca
   rdfs:label "Address GAVIC411436309 of Rural type" ;
 .
 ```
+### Geofabric
+#### Original format from test data
+```
+<http://linked.data.gov.au/dataset/geofabric/contractedcatchment/12101547>
+  rdf:type geof:ContractedCatchment ;
+  geof:perimeterLength [
+      qudt:numericValue "0.839999999999691"^^xsd:float ;
+      qudt:unit <http://qudt.org/vocab/unit/DEG> ;
+    ] ;
+  geof:shapeArea [
+      qudt:numericValue "0.0179125000000005"^^xsd:float ;
+      qudt:unit <http://qudt.org/vocab/unit/DEG2> ;
+    ] ;
+  geox:hasAreaM2 [
+      data:value 173807875.618321 ;
+      qb4st:crs <http://www.opengis.net/def/crs/EPSG/0/3577> ;
+    ] ;
+  geox:hasAreaM2 [
+      data:value 173889207.14082238 ;
+      qb4st:crs <http://www.opengis.net/def/crs/EPSG/0/4938> ;
+    ] ;
+  reg:register <http://linked.data.gov.au/dataset/geofabric/contractedcatchment/> ;
+  dc:source "Bureau of Meteorology" ;
+  geo:sfWithin <http://linked.data.gov.au/dataset/geofabric/drainagedivision/9400210> ;
+  geo:sfWithin <http://linked.data.gov.au/dataset/geofabric/riverregion/9400345> ;
+.
+```
+#### Minor regularization
+1. `reg:register` &rarr; `loci:isMemberOf` 
+2. add explicit `geo:hasGeometry` link to geometry service
+```
+<http://linked.data.gov.au/dataset/geofabric/contractedcatchment/12101547>
+  rdf:type geof:ContractedCatchment ;
+  geof:perimeterLength [
+      qudt:numericValue "0.839999999999691"^^xsd:float ;
+      qudt:unit <http://qudt.org/vocab/unit/DEG> ;
+    ] ;
+  geof:shapeArea [
+      qudt:numericValue "0.0179125000000005"^^xsd:float ;
+      qudt:unit <http://qudt.org/vocab/unit/DEG2> ;
+    ] ;
+  geox:hasAreaM2 [
+      data:value 173807875.618321 ;
+      qb4st:crs <http://www.opengis.net/def/crs/EPSG/0/3577> ;
+    ] ;
+  geox:hasAreaM2 [
+      data:value 173889207.14082238 ;
+      qb4st:crs <http://www.opengis.net/def/crs/EPSG/0/4938> ;
+    ] ;
+  loci:isMemberOf <http://linked.data.gov.au/dataset/geofabric/contractedcatchment/> ;
+  dc:source "Bureau of Meteorology" ;
+  geo:hasGeometry <http://linked.data.gov.au/dataset/loci-geometry/contractedcatchment/12101547> ;
+  geo:sfWithin <http://linked.data.gov.au/dataset/geofabric/drainagedivision/9400210> ;
+  geo:sfWithin <http://linked.data.gov.au/dataset/geofabric/riverregion/9400345> ;
+.
+```
