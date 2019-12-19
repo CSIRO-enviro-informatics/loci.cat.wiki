@@ -1,7 +1,7 @@
 The ontologies for the initial Loc-I datasets were developed by different teams spread over an extended period. 
 As a consequence they follow a variety of design patterns and are highly uneven in their level of detail and the way in which they re-use standard elements from existing RDF vocabularies. Some ontology designers are comfortable borrowing a lot from existing RDF vocabularies, while others prefer to define most things fresh and then map to other RDF vocabularies later, or never. This is partly just a personal preference, but also reflects the level of trust for RDF vocabularies not under local control. 
 
-This issue is particularly significant in the context of developing [rules for Loc-I dataset](Rules-for-Loc-I-datasets) where we want to include many datasets from multiple sources. Given the diversity of data sources, the use of common ontology elements make it easier to implement common query patterns. For this reason we recommend use of elements from a core set of existing RDF vocabularies _as much as possible_ including:
+This is particularly significant in the context of developing [rules for Loc-I dataset](Rules-for-Loc-I-datasets) where we want to include many datasets from multiple sources. Given the diversity of data sources, the use of common ontology elements make it easier to implement common query patterns. For this reason we recommend use of elements from a core set of existing RDF vocabularies _as much as possible_ including:
 
 - [RDF](http://www.w3.org/1999/02/22-rdf-syntax-ns) and [RDFS](http://www.w3.org/2000/01/rdf-schema)
 - [Dublin Core terms](http://purl.org/dc/terms/)
@@ -9,7 +9,13 @@ This issue is particularly significant in the context of developing [rules for L
 - [GeoSPARQL](http://www.opengis.net/ont/geosparql) and [Simple Features](http://www.opengis.net/ont/sf)
 - [AGLDWG Datatypes](http://linked.data.gov.au/def/datatype/) 
 
-It is proposed to revise the original ontologies to use elements from these vocabularies in preference to defining new elements wherever possible, and in particular so that all Loc-I datasets can follow a common core model as described in https://github.com/CSIRO-enviro-informatics/loci.cat/wiki/Rules-for-Loc-I-datasets . We have started this process by refactoring the [ASGS Ontology](https://github.com/AGLDWG/asgs-ont) . Conversion of the original data from the cache to the preferred pattern is illustrated by the examples below: 
+and then
+- [loc-i ontology](http://linked.data.gov.au/def/loci)
+- [GeoSPARQL extensions](http://linked.data.gov.au/def/geox#)
+
+It is proposed to revise the original ontologies to use elements from these vocabularies in preference to elements in local/new namespaces wherever possible, and in particular so that all Loc-I datasets can follow a common core model as described in https://github.com/CSIRO-enviro-informatics/loci.cat/wiki/Rules-for-Loc-I-datasets . We have started this process by refactoring the [ASGS Ontology](https://github.com/AGLDWG/asgs-ont) and making more minor adjustments to the [G-NAF Ontology](https://github.com/AGLDWG/gnaf-ont) and [Geofabric Ontology](http://linked.data.gov.au/def/geofabric#) or usage patterns. 
+
+Conversion of the original data from the cache to the preferred pattern is illustrated by the examples below: 
 
 ## Examples
 ### ASGS
@@ -49,6 +55,7 @@ It is proposed to revise the original ontologies to use elements from these voca
 2. `asgs:mbCode2016` replaced by generic `asgs:code` with a string datatype
 3. `asgs:isStatisticalAreaLevel1Of` replaced by a `asgs:contains` and matching `asgs:within` 
 4. type of geometry is explicit
+5. `reg:register` &rarr; `loci:isMemberOf` and inverse
 ```
 
 <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000>
@@ -65,11 +72,14 @@ It is proposed to revise the original ontologies to use elements from these voca
       data:value 95157257.606680378 ;
       ns21:crs <http://www.opengis.net/def/crs/EPSG/0/3857> ;
     ] ;
+  loci:isMemberOf <http://linked.data.gov.au/dataset/asgs2016/meshblock/> ;
   geo:hasGeometry [
       rdf:type sf:MultiSurface ;
       geo:asGML """<gml:MultiSurface ..."""^^geo:gmlLiteral ;
     ] ;
 .
+
+<http://linked.data.gov.au/dataset/asgs2016/meshblock/> rdfs:member <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> .
 
 <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801>
   rdf:type asgs:StatisticalAreaLevel1 ;
@@ -77,7 +87,10 @@ It is proposed to revise the original ontologies to use elements from these voca
   asgs:code "20503108801"^^asgs-id:sa1Maincode2016 ;
   asgs:code "20503108801"^^asgs-id:statisticalArea1Sa111DigitCode ;
   asgs:contains <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> ;
+  loci:isMemberOf <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/> ;
 .
+
+<http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/> rdfs:member <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801> .
 ```
 
 #### replace ASGS properties with generic ones
@@ -99,6 +112,7 @@ It is proposed to revise the original ontologies to use elements from these voca
     ] ;
   dcterms:identifier "20663970000"^^asgs-id:mbCode2016 ;
   dcterms:type mbcat:primary-production ;
+  loci:isMemberOf <http://linked.data.gov.au/dataset/asgs2016/meshblock/> ;
   geo:hasGeometry [
       rdf:type sf:MultiSurface ;
       geo:asGML """<gml:MultiSurface ..."""^^geo:gmlLiteral ;
@@ -106,13 +120,18 @@ It is proposed to revise the original ontologies to use elements from these voca
   geo:sfWithin <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801> ;
 .
 
+<http://linked.data.gov.au/dataset/asgs2016/meshblock/> rdfs:member <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> .
+
 <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801>
   rdf:type asgs:StatisticalAreaLevel1 ;
   rdf:type geo:Feature ;
   dcterms:identifier "20503108801"^^asgs-id:sa1Maincode2016 ;
   dcterms:identifier "20503108801"^^asgs-id:statisticalArea1Sa111DigitCode ;
   geo:sfContains <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> ;
+  loci:isMemberOf <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/> ;
 .
+
+<http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/> rdfs:member <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801> .
 ```
 #### Externalize the geometry
 4. geometry blank-node &rarr; URI 
@@ -179,6 +198,7 @@ It is proposed to revise the original ontologies to use elements from these voca
 2. `gnaf:hasDateCreated` &rarr; `dcterms:created` and `gnaf:hasDateLastModified` &rarr; `dcterms:modified`
 3. add `dcterms:identifier` for the G-NAF identifier
 4. `gnaf:Geocode` &rarr; `sf:Point`
+5. Add collection-membership triples
 ```
 <http://linked.data.gov.au/dataset/gnaf-2016-05/address/GAVIC411436309>
   rdf:type gnaf:Address ;
@@ -204,12 +224,13 @@ It is proposed to revise the original ontologies to use elements from these voca
       geo:asWKT "<http://www.opengis.net/def/crs/EPSG/0/4283> POINT(145.35714361 -38.34785008)"^^geo:wktLiteral ;
       rdfs:label "Property Access Point Setback" ;
     ] ;
+  loci:isMemberOf <http://linked.data.gov.au/dataset/gnaf-2016-05/address/> ;
   rdfs:comment "1 Mcleod Road, French Island, VIC 3921" ;
   rdfs:label "Address GAVIC411436309 of Rural type" ;
 .
 ```
 #### Externalize the geometry
-4. geometry blank-node &rarr; URI 
+6. geometry blank-node &rarr; URI 
 ```
 <http://linked.data.gov.au/dataset/gnaf-2016-05/address/GAVIC411436309>
   rdf:type gnaf:Address ;
@@ -230,6 +251,7 @@ It is proposed to revise the original ontologies to use elements from these voca
   dcterms:modified "2016-04-28"^^xsd:date ;
   dcterms:type <http://gnafld.net/def/gnaf/code/AddressTypes#Rural> ;
   geo:hasGeometry <http://linked.data.gov.au/dataset/loci-geometry/gnaf/GAVIC411436309> ;
+  loci:isMemberOf <http://linked.data.gov.au/dataset/gnaf-2016-05/address/> ;
   rdfs:comment "1 Mcleod Road, French Island, VIC 3921" ;
   rdfs:label "Address GAVIC411436309 of Rural type" ;
 .
