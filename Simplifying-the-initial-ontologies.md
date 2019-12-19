@@ -149,7 +149,8 @@ Conversion of the original data from the cache to the preferred pattern is illus
     ] ;
   dcterms:identifier "20663970000"^^asgs-id:mbCode2016 ;
   dcterms:type mbcat:primary-production ;
-  geo:hasGeometry <http://linked.data.gov.au/dataset/asgs2016-geometry/20663970000> ;
+  loci:isMemberOf <http://linked.data.gov.au/dataset/asgs2016/meshblock/> ;
+  geo:hasGeometry <http://linked.data.gov.au/dataset/loci-geometry/asgs2016/20663970000> ;
   geo:sfWithin <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/20503108801> ;
 .
 
@@ -158,8 +159,9 @@ Conversion of the original data from the cache to the preferred pattern is illus
   rdf:type geo:Feature ;
   dcterms:identifier "20503108801"^^asgs-id:sa1Maincode2016 ;
   dcterms:identifier "20503108801"^^asgs-id:statisticalArea1Sa111DigitCode ;
-  geo:hasGeometry <http://linked.data.gov.au/dataset/asgs2016-geometry/20503108801> ;
+  geo:hasGeometry <http://linked.data.gov.au/dataset/loci-geometry/asgs2016/20503108801> ;
   geo:sfContains <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663970000> ;
+  loci:isMemberOf <http://linked.data.gov.au/dataset/asgs2016/statisticalarealevel1/> ;
 .
 ```
 
@@ -307,7 +309,7 @@ Conversion of the original data from the cache to the preferred pattern is illus
     ] ;
   loci:isMemberOf <http://linked.data.gov.au/dataset/geofabric/contractedcatchment/> ;
   dc:source "Bureau of Meteorology" ;
-  geo:hasGeometry <http://linked.data.gov.au/dataset/loci-geometry/contractedcatchment/12101547> ;
+  geo:hasGeometry <http://linked.data.gov.au/dataset/loci-geometry/geofabric-contractedcatchment/12101547> ;
   geo:sfWithin <http://linked.data.gov.au/dataset/geofabric/drainagedivision/9400210> ;
   geo:sfWithin <http://linked.data.gov.au/dataset/geofabric/riverregion/9400345> ;
 .
