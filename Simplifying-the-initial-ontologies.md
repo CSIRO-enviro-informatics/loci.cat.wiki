@@ -19,6 +19,6 @@ Conversion of the original data from the cache to the preferred pattern is illus
 
 ## Examples
 
-[ASGS](https://github.com/CSIRO-enviro-informatics/asgs-dataset/issues/13)
-[G-NAF](https://github.com/CSIRO-enviro-informatics/gnaf-dataset/issues/11)
-[Geofabric](https://github.com/CSIRO-enviro-informatics/geofabric-dataset/issues/26)
+* [ASGS](https://github.com/CSIRO-enviro-informatics/asgs-dataset/issues/13)
+* [G-NAF](https://github.com/CSIRO-enviro-informatics/gnaf-dataset/issues/11)
+* [Geofabric](https://github.com/CSIRO-enviro-informatics/geofabric-dataset/issues/26)
