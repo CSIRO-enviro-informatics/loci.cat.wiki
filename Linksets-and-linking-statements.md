@@ -27,8 +27,7 @@ There are many potential linking predicates, but for the purposes of Loc-I the m
 
 The relationship is instantiated as a reified statement, which allows additional information to be associated with the link. This can include provenance information, or might measure the amount of overlap (using `geox:hasArea` as a property of the linking statement). 
 
-### Linking statement summary and example
-
+## Example
 ```
 <http://linked.data.gov.au/dataset/mb16cc/statement/to98614>
   rdf:type loci:LinkingStatement ;
@@ -42,8 +41,17 @@ The relationship is instantiated as a reified statement, which allows additional
   rdf:predicate geo:sfOverlaps ;
   rdf:subject <http://linked.data.gov.au/dataset/asgs2016/meshblock/20663930000> ;
 .
+
+<http://linked.data.gov.au/dataset/mb16cc>
+  rdf:type loci:Linkset ;
+  loci:hadGenerationMethod "by hand" ;
+  dcterms:created "2019-12-20"^^xsd:date ;
+  dcterms:creator <https://orcid.org/0000-0002-3884-3420> ;
+.
+
 ```
 
+## SPARQL used in remediating [sample linkset](https://github.com/CSIRO-enviro-informatics/loci-testdata/blob/master/loci-ld-dataset/loci-linkset-instances-1.ttl) 
 
 ```
 INSERT { ?l a loci:LinkingStatement , rdf:Statement . }
