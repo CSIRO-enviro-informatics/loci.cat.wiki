@@ -32,7 +32,7 @@ The relationship is instantiated as a reified statement, which allows additional
 <http://linked.data.gov.au/dataset/mb16cc/statement/to98614>
   rdf:type loci:LinkingStatement ;
   rdf:type rdf:Statement ;
-  geox:hasAreaM2 "567000.0" ;
+  geox:hasAreaM2 567000.0 ;
   loci:hadGenerationMethod "by hand" ;
   loci:isMemberOf <http://linked.data.gov.au/dataset/mb16cc> ;
   dcterms:created "2019-12-20"^^xsd:date ;
