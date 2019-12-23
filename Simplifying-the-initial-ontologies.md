@@ -16,8 +16,11 @@ and then
 It is proposed to revise the original ontologies to use elements from these vocabularies in preference to elements in local/new namespaces wherever possible, and in particular so that all Loc-I datasets can follow a common core model as described in https://github.com/CSIRO-enviro-informatics/loci.cat/wiki/Rules-for-Loc-I-datasets . We have started this process by refactoring the [ASGS Ontology](https://github.com/AGLDWG/asgs-ont) and making more minor adjustments to the [G-NAF Ontology](https://github.com/AGLDWG/gnaf-ont) and [Geofabric Ontology](http://linked.data.gov.au/def/geofabric#) or usage patterns. 
 
 Conversion of the original data from the cache to the preferred pattern is illustrated by the examples below: 
+* [original form](https://raw.githubusercontent.com/CSIRO-enviro-informatics/loci-testdata/simplify-1/loci-ld-dataset/loci-instances-0.ttl)
+* [simplified/harmonized form](https://raw.githubusercontent.com/CSIRO-enviro-informatics/loci-testdata/simplify-1/loci-ld-dataset/loci-instances-1.ttl)
 
 ## Examples
+Details by product: 
 
 * [ASGS](https://github.com/CSIRO-enviro-informatics/asgs-dataset/issues/13)
 * [G-NAF](https://github.com/CSIRO-enviro-informatics/gnaf-dataset/issues/11)
