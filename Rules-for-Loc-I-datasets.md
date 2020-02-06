@@ -3,6 +3,16 @@
 This page describes rules for datasets to be Loc-I conformant. 
 Conforming to these rules will enable datasets to be integrated in the Loc-I index.
 
+Loc-I datasets focus on spatial indexing. 
+Application-datasets can refer to Loc-I features to support their spatial indexing. 
+
+Scope of Loc-I spatial datasets
+- geometry (described as a point, line, line, polygon, set of pixels or DGGS cells)
+- identity (expressed as a URI)
+- classification (the type of the feature from the context in which it was defined, e.g. MeshBlock, Address, Catchment) 
+
+In the context of Loc-I almost no other, application-oriented properties or attributes should be associated with a Loc-I feature. 
+
 Contents
 * [Fields to include for Loc-I feature instance](#required-fields-for-loc-i-feature-instances)
 * [Topology rules and standardisation](#topology-rules-and-standardisation)
